@@ -69,9 +69,19 @@
             post(q).then(function(r) {
                 if (!r.success) { mb.innerHTML = '<div class="ld-empty">' + (r.data || T('error', 'Error')) + '</div>'; return; }
                 mh.textContent = r.data.title; mb.innerHTML = r.data.html; if (tab) setTab(tab);
+                if (S.note) { showNote(S.note); S.note = null; }
             });
         }
         
+        // Shows a result box at the top of the open popup tab (stays until closed with its x).
+        function showNote(n) {
+            var host = mb.querySelector('.ld-mpane.on') || mb, box = document.createElement('div');
+            box.className = 'ld-note ' + (n.type || 'ok'); box.setAttribute('role', 'status');
+            box.innerHTML = '<button type="button" class="ld-note-x" aria-label="' + T('close', 'Close') + '">×</button><div>' + n.html + '</div>';
+            box.querySelector('.ld-note-x').addEventListener('click', function() { box.remove(); });
+            host.insertBefore(box, host.firstChild); if (box.scrollIntoView) { box.scrollIntoView({ block: 'nearest' }); }
+        }
+
         // Closes the popup modal and refreshes the current section if something was changed.
         function closeModal(force) {
             modal.classList.remove('on'); document.body.classList.remove('ld-noscroll');
@@ -102,6 +112,7 @@
             if (!r.success) { toast(r.data || T('error', 'Error'), 1); return; }
             var d = r.data || {};
             if (d.msg) toast(d.msg);
+            if (d.note) { if (inM) { S.note = d.note; } else { toast(d.note.text, d.note.type === 'bad'); } }   // result box shown inside the popup
             if (d.csv) {
                 var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([d.csv], { type: 'text/csv' })); a.download = d.name;
                 document.body.appendChild(a); a.click(); a.remove(); return;

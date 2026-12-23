@@ -197,7 +197,7 @@ function lddash_sec_profile(){
     return lddash_phead(__('My Profile', 'ld-pro-dashboard'),__('Update your account details.', 'ld-pro-dashboard')).'<div class="ld-card" style="max-width:720px"><form class="ld-form" data-do="profile_save"><div class="ld-fg">'
         .lddash_f(__('First name', 'ld-pro-dashboard'),'first_name',$u->first_name).lddash_f(__('Last name', 'ld-pro-dashboard'),'last_name',$u->last_name).lddash_f(__('Display name', 'ld-pro-dashboard'),'display_name',$u->display_name).lddash_f(__('Email', 'ld-pro-dashboard'),'email',$u->user_email,'email')
         .lddash_f(__('New password (optional)', 'ld-pro-dashboard'),'password','','password','autocomplete="new-password"').lddash_f(__('Confirm new password', 'ld-pro-dashboard'),'password2','','password','autocomplete="new-password"')
-        .'</div><div class="ld-row"><button class="ld-btn" type="submit">' . esc_html__('Save changes', 'ld-pro-dashboard') . '</button><a class="ld-btn ghost" href="'.esc_url(wp_logout_url(home_url('/'))).'">' . esc_html__('Logout', 'ld-pro-dashboard') . '</a></div></form></div>';
+        .'</div>'.(function_exists('lddash_profile_extra_html')?lddash_profile_extra_html($u->ID):'').'<div class="ld-row"><button class="ld-btn" type="submit">' . esc_html__('Save changes', 'ld-pro-dashboard') . '</button><a class="ld-btn ghost" href="'.esc_url(wp_logout_url(home_url('/'))).'">' . esc_html__('Logout', 'ld-pro-dashboard') . '</a></div></form></div>';
 }
 
 /**

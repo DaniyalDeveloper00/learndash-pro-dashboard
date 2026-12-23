@@ -53,7 +53,7 @@ function lddash_modal_user_edit($uid){
         .lddash_f(__('Display name', 'ld-pro-dashboard'),'display_name',$u->display_name,'text','required')
         .lddash_f(__('Email', 'ld-pro-dashboard'),'email',$u->user_email,'email','required')
         .lddash_f(__('New password (leave blank to keep current)', 'ld-pro-dashboard'),'password','','password','autocomplete="new-password"')
-        .'</div><div class="ld-row"><button type="submit" class="ld-btn">' . esc_html__('Save changes', 'ld-pro-dashboard') . '</button></div></form>';
+        .'</div>'.(function_exists('lddash_edituser_extra_html')?lddash_edituser_extra_html($uid):'').'<div class="ld-row"><button type="submit" class="ld-btn">' . esc_html__('Save changes', 'ld-pro-dashboard') . '</button></div></form>';
     return ['title'=>sprintf(__('Edit user — %s', 'ld-pro-dashboard'),$u->display_name),'html'=>$h];
 }
 
@@ -110,7 +110,7 @@ function lddash_modal_newuser($role,$gid){
     $go=['0'=>__('— No group —', 'ld-pro-dashboard')]; foreach(lddash_leader_groups() as $g) $go[$g]=get_the_title($g);
     $f.=lddash_fs(__('Add to group', 'ld-pro-dashboard'),'group',$go,$gid);
     if($admin){ $co=['0'=>__('— No course —', 'ld-pro-dashboard')]; foreach(lddash_courses() as $c) $co[$c->ID]=$c->post_title; $f.=lddash_fs(__('Enroll in course', 'ld-pro-dashboard'),'course',$co); }
-    $f.='</div><label class="ld-chk"><input type="checkbox" name="notify" value="1" checked> ' . esc_html__('Send welcome email', 'ld-pro-dashboard') . '</label><div class="ld-row"><button class="ld-btn" type="submit">' . esc_html__('Create account', 'ld-pro-dashboard') . '</button></div></form>';
+    $f.='</div>'.(function_exists('lddash_newuser_extra_html')?lddash_newuser_extra_html():'').'<label class="ld-chk"><input type="checkbox" name="notify" value="1" checked> ' . esc_html__('Send welcome email', 'ld-pro-dashboard') . '</label><div class="ld-row"><button class="ld-btn" type="submit">' . esc_html__('Create account', 'ld-pro-dashboard') . '</button></div></form>';
     return ['title'=>__('New account', 'ld-pro-dashboard'),'html'=>$f];
 }
 

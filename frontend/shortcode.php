@@ -15,7 +15,7 @@ function lddash_enqueue_assets(){
     wp_enqueue_style('lddash', LDDASH_URL.'frontend/assets/dashboard.css', [], LDDASH_VER);
     wp_add_inline_style('lddash', lddash_vars());
     wp_enqueue_script('lddash', LDDASH_URL.'frontend/assets/dashboard.js', [], LDDASH_VER, true);
-    wp_localize_script('lddash', 'LDDASH', ['ajax'=>admin_url('admin-ajax.php'),'nonce'=>wp_create_nonce('lddash'),'poll'=>60,'i18n'=>['error'=>__('Error', 'ld-pro-dashboard'),'server_error'=>__('Server error.', 'ld-pro-dashboard'),'unknown'=>__('Unknown', 'ld-pro-dashboard'),'loading'=>__('Loading...', 'ld-pro-dashboard'),'network_error'=>__('Network Error', 'ld-pro-dashboard'),'no_tabs'=>__('No tabs are available for your account.', 'ld-pro-dashboard')]]);
+    wp_localize_script('lddash', 'LDDASH', ['ajax'=>admin_url('admin-ajax.php'),'nonce'=>wp_create_nonce('lddash'),'poll'=>60,'i18n'=>['error'=>__('Error', 'ld-pro-dashboard'),'server_error'=>__('Server error.', 'ld-pro-dashboard'),'unknown'=>__('Unknown', 'ld-pro-dashboard'),'loading'=>__('Loading...', 'ld-pro-dashboard'),'network_error'=>__('Network Error', 'ld-pro-dashboard'),'no_tabs'=>__('No tabs are available for your account.', 'ld-pro-dashboard'),'close'=>__('Close', 'ld-pro-dashboard')]]);
 }
 
 /**

@@ -3,7 +3,7 @@
  * Plugin Name: LearnDash PRO Dashboard
  * Plugin URI:  https://freesolution.site
  * Description: AJAX-powered frontend dashboard for LearnDash (Admin, Group Leader, Student): ProPanel-style reports, content management, taxonomies, notifications and memberships. Built by Dany.
- * Version:     2.10.0
+ * Version:     2.12.0
  * Author:      Dany
  * Author URI:  https://freesolution.site
  * Text Domain: ld-pro-dashboard
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
 
-define( 'LDDASH_VER', '2.10.0' );
+define( 'LDDASH_VER', '2.12.0' );
 define( 'LDDASH_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LDDASH_URL', plugin_dir_url( __FILE__ ) );
 
@@ -55,6 +55,7 @@ require_once LDDASH_DIR . 'frontend/notifications.php';  // bell + notifications
 require_once LDDASH_DIR . 'frontend/student.php';        // learner progress screens
 require_once LDDASH_DIR . 'frontend/achievements.php';   // LearnDash Achievements + points        // learner progress screens
 require_once LDDASH_DIR . 'frontend/membership.php';     // plans, subscriptions, company seats
+require_once LDDASH_DIR . 'frontend/acf-fields.php';     // registration fields (ACF) + data consent on New account / Edit user
 require_once LDDASH_DIR . 'frontend/seats.php';          // group seats: bought / used / left (WooCommerce or admin)
 require_once LDDASH_DIR . 'frontend/woocommerce.php';    // WooCommerce orders + official subscriptions
 require_once LDDASH_DIR . 'frontend/shortcode.php';

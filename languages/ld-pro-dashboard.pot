@@ -5,9 +5,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: LearnDash PRO Dashboard 2.10.0\n"
+"Project-Id-Version: LearnDash PRO Dashboard 2.12.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 15:34+0500\n"
+"POT-Creation-Date: 2026-12-23 13:13+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -239,7 +239,7 @@ msgstr ""
 msgid "Group Leader"
 msgstr ""
 
-#: admin/settings.php:97 frontend/ajax.php:188 frontend/ajax.php:191
+#: admin/settings.php:97 frontend/ajax.php:204 frontend/ajax.php:207
 #: frontend/content.php:314 frontend/content.php:396 frontend/content.php:411
 #: frontend/modals.php:78 frontend/modals.php:80 frontend/modals.php:109
 #: frontend/renderers.php:64 frontend/reports.php:243 frontend/reports.php:295
@@ -475,6 +475,60 @@ msgstr ""
 msgid "Review Course Button"
 msgstr ""
 
+#: frontend/acf-fields.php:50
+msgid "Contact the administrator or your group leader to change it."
+msgstr ""
+
+#: frontend/acf-fields.php:91
+msgid "Terms and conditions"
+msgstr ""
+
+#: frontend/acf-fields.php:92
+msgid "Personal data processing policy"
+msgstr ""
+
+#. translators: 1: link to the Terms and conditions, 2: link to the data processing policy
+#: frontend/acf-fields.php:94
+#, php-format
+msgid ""
+"I confirm that this person authorized the processing of their personal data "
+"and accepts the %1$s and the %2$s."
+msgstr ""
+
+#: frontend/acf-fields.php:127
+#, php-format
+msgid "Please choose a valid option for %s."
+msgstr ""
+
+#: frontend/acf-fields.php:128
+#, php-format
+msgid "Please enter a valid email for %s."
+msgstr ""
+
+#: frontend/acf-fields.php:129
+#, php-format
+msgid "%s must be a number."
+msgstr ""
+
+#: frontend/acf-fields.php:131
+#, php-format
+msgid "Please enter a valid date for %s."
+msgstr ""
+
+#: frontend/acf-fields.php:133
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: frontend/acf-fields.php:136
+#, php-format
+msgid "This %s is already registered to another account."
+msgstr ""
+
+#: frontend/acf-fields.php:154
+msgid "Please confirm the data processing consent."
+msgstr ""
+
 #: frontend/achievements.php:15
 msgid "Please log in to view your achievements."
 msgstr ""
@@ -608,114 +662,144 @@ msgstr ""
 msgid "Removed from group"
 msgstr ""
 
-#: frontend/ajax.php:117
-#, php-format
-msgid "%d added"
+#: frontend/ajax.php:109
+msgid "Please enter at least one email."
 msgstr ""
 
-#: frontend/ajax.php:117
+#: frontend/ajax.php:121
 #, php-format
-msgid "%d skipped: seat limit reached (request more seats in Membership)"
+msgid "%d learner added to the group."
+msgid_plural "%d learners added to the group."
+msgstr[0] ""
+msgstr[1] ""
+
+#: frontend/ajax.php:122
+#, php-format
+msgid "%d was already in the group."
+msgid_plural "%d were already in the group."
+msgstr[0] ""
+msgstr[1] ""
+
+#: frontend/ajax.php:123
+msgid "No account found for:"
 msgstr ""
 
-#: frontend/ajax.php:117
-#, php-format
-msgid "not found: %s"
+#: frontend/ajax.php:123
+msgid "Create their accounts first with \"Create new learner\", then add them."
 msgstr ""
 
-#: frontend/ajax.php:120 frontend/ajax.php:127 frontend/ajax.php:130
-#: frontend/ajax.php:156 frontend/ajax.php:172 frontend/membership.php:159
+#: frontend/ajax.php:123 frontend/modals.php:79
+msgid "Create new learner"
+msgstr ""
+
+#: frontend/ajax.php:124
+msgid "Not a valid email:"
+msgstr ""
+
+#: frontend/ajax.php:125
+#, php-format
+msgid "%d skipped: no seats left."
+msgid_plural "%d skipped: no seats left."
+msgstr[0] ""
+msgstr[1] ""
+
+#: frontend/ajax.php:125
+msgid "Request more seats in Membership."
+msgstr ""
+
+#: frontend/ajax.php:130 frontend/ajax.php:137 frontend/ajax.php:140
+#: frontend/ajax.php:168 frontend/ajax.php:186 frontend/membership.php:159
 #: frontend/modals.php:28 frontend/modals.php:48 frontend/modals.php:98
 #: frontend/renderers.php:41
 msgid "User not found."
 msgstr ""
 
-#: frontend/ajax.php:123 frontend/ajax.php:135 frontend/content.php:487
+#: frontend/ajax.php:133 frontend/ajax.php:145 frontend/content.php:487
 #: frontend/sections.php:106
 msgid "Updated"
 msgstr ""
 
-#: frontend/ajax.php:127
+#: frontend/ajax.php:137
 msgid "Group Leader role granted"
 msgstr ""
 
-#: frontend/ajax.php:132
+#: frontend/ajax.php:142
 msgid "Leader role removed"
 msgstr ""
 
-#: frontend/ajax.php:139 frontend/ajax.php:159 frontend/ajax.php:180
+#: frontend/ajax.php:149 frontend/ajax.php:171 frontend/ajax.php:194
 msgid "Please enter a valid email."
 msgstr ""
 
-#: frontend/ajax.php:139
+#: frontend/ajax.php:149
 msgid "This email is already registered."
 msgstr ""
 
-#: frontend/ajax.php:145
+#: frontend/ajax.php:155
 msgid "Please select a group."
 msgstr ""
 
-#: frontend/ajax.php:146
+#: frontend/ajax.php:156
 msgid ""
 "Seat limit reached for this company. Request more seats in the Membership "
 "page."
 msgstr ""
 
-#: frontend/ajax.php:151
+#: frontend/ajax.php:163
 msgid "Account created"
 msgstr ""
 
-#: frontend/ajax.php:157 frontend/modals.php:49
+#: frontend/ajax.php:169 frontend/modals.php:49
 msgid "This account role cannot be edited here."
 msgstr ""
 
-#: frontend/ajax.php:160 frontend/ajax.php:180
+#: frontend/ajax.php:172 frontend/ajax.php:194
 msgid "This email belongs to another account."
 msgstr ""
 
-#: frontend/ajax.php:162
+#: frontend/ajax.php:174
 msgid "Display name is required."
 msgstr ""
 
-#: frontend/ajax.php:165 frontend/ajax.php:182
+#: frontend/ajax.php:177 frontend/ajax.php:196
 msgid "Password must be at least 8 characters."
 msgstr ""
 
-#: frontend/ajax.php:167
+#: frontend/ajax.php:181
 msgid "User updated"
 msgstr ""
 
-#: frontend/ajax.php:173
+#: frontend/ajax.php:187
 msgid "Only learner accounts can be deleted here."
 msgstr ""
 
-#: frontend/ajax.php:175
+#: frontend/ajax.php:189
 msgid "The user could not be deleted."
 msgstr ""
 
-#: frontend/ajax.php:176
+#: frontend/ajax.php:190
 msgid "User deleted"
 msgstr ""
 
-#: frontend/ajax.php:182
+#: frontend/ajax.php:196
 msgid "Passwords do not match."
 msgstr ""
 
-#: frontend/ajax.php:185
+#: frontend/ajax.php:201
 msgid "Profile updated"
 msgstr ""
 
-#: frontend/ajax.php:188 frontend/modals.php:39 frontend/reports.php:259
+#: frontend/ajax.php:204 frontend/modals.php:39 frontend/reports.php:259
 #: frontend/reports.php:333 frontend/reports.php:358
 msgid "Group"
 msgstr ""
 
-#: frontend/ajax.php:188 frontend/modals.php:54 frontend/modals.php:108
+#: frontend/ajax.php:204 frontend/modals.php:54 frontend/modals.php:108
 #: frontend/reports.php:354 frontend/sections.php:198
 msgid "Email"
 msgstr ""
 
-#: frontend/ajax.php:188 frontend/ajax.php:191 frontend/content.php:31
+#: frontend/ajax.php:204 frontend/ajax.php:207 frontend/content.php:31
 #: frontend/content.php:204 frontend/content.php:254 frontend/modals.php:36
 #: frontend/renderers.php:34 frontend/reports.php:209 frontend/reports.php:295
 #: frontend/reports.php:332 frontend/reports.php:333 frontend/reports.php:351
@@ -723,19 +807,19 @@ msgstr ""
 msgid "Course"
 msgstr ""
 
-#: frontend/ajax.php:188
+#: frontend/ajax.php:204
 msgid "Progress %"
 msgstr ""
 
-#: frontend/ajax.php:188
+#: frontend/ajax.php:204
 msgid "Steps done"
 msgstr ""
 
-#: frontend/ajax.php:188
+#: frontend/ajax.php:204
 msgid "Total steps"
 msgstr ""
 
-#: frontend/ajax.php:188 frontend/content.php:205 frontend/content.php:247
+#: frontend/ajax.php:204 frontend/content.php:205 frontend/content.php:247
 #: frontend/content.php:396 frontend/content.php:411 frontend/content.php:419
 #: frontend/membership.php:304 frontend/membership.php:318
 #: frontend/seats.php:272 frontend/sections.php:106 frontend/woocommerce.php:37
@@ -744,47 +828,47 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: frontend/ajax.php:188
+#: frontend/ajax.php:204
 msgid "Completed on"
 msgstr ""
 
-#: frontend/ajax.php:191 frontend/content.php:32 frontend/content.php:283
+#: frontend/ajax.php:207 frontend/content.php:32 frontend/content.php:283
 #: frontend/content.php:302 frontend/renderers.php:32 frontend/renderers.php:34
 #: frontend/sections.php:249
 msgid "Quiz"
 msgstr ""
 
-#: frontend/ajax.php:191 frontend/quiz-detail.php:143 frontend/renderers.php:34
+#: frontend/ajax.php:207 frontend/quiz-detail.php:143 frontend/renderers.php:34
 #: frontend/sections.php:249
 msgid "Score"
 msgstr ""
 
-#: frontend/ajax.php:191
+#: frontend/ajax.php:207
 msgid "Percent"
 msgstr ""
 
-#: frontend/ajax.php:191 frontend/quiz-detail.php:144 frontend/renderers.php:34
+#: frontend/ajax.php:207 frontend/quiz-detail.php:144 frontend/renderers.php:34
 #: frontend/sections.php:249
 msgid "Result"
 msgstr ""
 
-#: frontend/ajax.php:191 frontend/content.php:419 frontend/renderers.php:34
+#: frontend/ajax.php:207 frontend/content.php:419 frontend/renderers.php:34
 #: frontend/sections.php:249 frontend/woocommerce.php:37
 #: frontend/woocommerce.php:141 frontend/woocommerce.php:151
 msgid "Date"
 msgstr ""
 
-#: frontend/ajax.php:191 frontend/quiz-detail.php:144 frontend/renderers.php:32
+#: frontend/ajax.php:207 frontend/quiz-detail.php:144 frontend/renderers.php:32
 #: frontend/sections.php:246
 msgid "Passed"
 msgstr ""
 
-#: frontend/ajax.php:191 frontend/quiz-detail.php:144 frontend/renderers.php:32
+#: frontend/ajax.php:207 frontend/quiz-detail.php:144 frontend/renderers.php:32
 #: frontend/sections.php:246
 msgid "Failed"
 msgstr ""
 
-#: frontend/ajax.php:198 frontend/content.php:497
+#: frontend/ajax.php:214 frontend/content.php:497
 msgid "Unknown action."
 msgstr ""
 
@@ -2211,10 +2295,6 @@ msgstr ""
 msgid "Add learners"
 msgstr ""
 
-#: frontend/modals.php:79
-msgid "Create new learner"
-msgstr ""
-
 #: frontend/modals.php:80
 #, php-format
 msgid "Members (%d)"
@@ -3517,6 +3597,10 @@ msgstr ""
 
 #: frontend/shortcode.php:18
 msgid "No tabs are available for your account."
+msgstr ""
+
+#: frontend/shortcode.php:18
+msgid "Close"
 msgstr ""
 
 #: frontend/shortcode.php:28

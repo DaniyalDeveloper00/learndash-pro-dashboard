@@ -105,16 +105,26 @@ add_action('wp_ajax_lddash',function(){
             $ok(['msg'=>$do==='group_add'?__('Added to group', 'ld-pro-dashboard'):__('Removed from group', 'ld-pro-dashboard')]);
         // Add many learners to a group by pasting their emails.
         case 'group_add_emails':
-            if(!$own($gid)) $no(); $list=preg_split('/[\s,;]+/',(string)($_POST['emails']??''),-1,PREG_SPLIT_NO_EMPTY); $n=0; $miss=[]; $full=0;
+            if(!$own($gid)) $no(); $list=array_values(array_unique(preg_split('/[\s,;]+/',(string)($_POST['emails']??''),-1,PREG_SPLIT_NO_EMPTY)));
+            if(!$list) $no(__('Please enter at least one email.', 'ld-pro-dashboard'));
+            $n=0; $miss=[]; $bad=[]; $already=0; $full=0;
             foreach($list as $em){
-                $em=sanitize_email($em); $u=is_email($em)?get_user_by('email',$em):false;
-                if(!$u){ $miss[]=$em; continue; }
-                if(in_array($u->ID,lddash_group_users($gid),true)) continue;
+                $em=sanitize_email($em); if(!is_email($em)){ $bad[]=$em; continue; }
+                $u=get_user_by('email',$em); if(!$u){ $miss[]=$em; continue; }
+                if(in_array($u->ID,lddash_group_users($gid),true)){ $already++; continue; }
                 if(function_exists('lddash_seat_left')){ $left=lddash_seat_left($gid); if($left!==null&&$left<1){ $full++; continue; } }   // company seat limit
                 ld_update_group_access($u->ID,$gid,false); $n++;
             }
             lddash_flush_course_cache($gid);
-            $ok(['msg'=>sprintf(__('%d added', 'ld-pro-dashboard'),$n).($full?' · '.sprintf(__('%d skipped: seat limit reached (request more seats in Membership)', 'ld-pro-dashboard'),$full):'').($miss?' · '.sprintf(__('not found: %s', 'ld-pro-dashboard'),implode(', ',array_slice($miss,0,5))):'')]);
+            // Result shown inside the group popup (a toast alone was easy to miss, e.g. behind a chat bubble).
+            $lines=[];
+            if($n) $lines[]=esc_html(sprintf(_n('%d learner added to the group.','%d learners added to the group.',$n, 'ld-pro-dashboard'),$n));
+            if($already) $lines[]=esc_html(sprintf(_n('%d was already in the group.','%d were already in the group.',$already, 'ld-pro-dashboard'),$already));
+            if($miss) $lines[]='<b>'.esc_html__('No account found for:', 'ld-pro-dashboard').'</b> '.esc_html(implode(', ',$miss)).'<br><small>'.esc_html__('Create their accounts first with "Create new learner", then add them.', 'ld-pro-dashboard').'</small> <button type="button" class="ld-btn sm" data-do="modal" data-m="newuser" data-group="'.(int)$gid.'">'.esc_html__('Create new learner', 'ld-pro-dashboard').'</button>';
+            if($bad) $lines[]='<b>'.esc_html__('Not a valid email:', 'ld-pro-dashboard').'</b> '.esc_html(implode(', ',$bad));
+            if($full) $lines[]='<b>'.esc_html(sprintf(_n('%d skipped: no seats left.','%d skipped: no seats left.',$full, 'ld-pro-dashboard'),$full)).'</b> '.esc_html__('Request more seats in Membership.', 'ld-pro-dashboard');
+            $type=$n&&!$miss&&!$bad&&!$full?'ok':($n?'warn':'bad');
+            $ok(['note'=>['type'=>$type,'html'=>implode('<br>',$lines),'text'=>wp_strip_all_tags(implode(' ',$lines))]]);
         // Add / remove a group leader of one group (admin only).
         case 'group_leader_add': case 'group_leader_remove':
             if(!$admin||!$uid||!$gid) $no(); $u=get_userdata($uid); if(!$u) $no(__('User not found.', 'ld-pro-dashboard'));
@@ -144,8 +154,10 @@ add_action('wp_ajax_lddash',function(){
             if($gid&&!$own($gid)) $no();
             if(!$admin&&!$gid) $no(__('Please select a group.', 'ld-pro-dashboard'));
             if($gid&&function_exists('lddash_seat_left')){ $left=lddash_seat_left($gid); if($left!==null&&$left<1) $no(__('Seat limit reached for this company. Request more seats in the Membership page.', 'ld-pro-dashboard')); }
+            $verr=apply_filters('lddash_user_create_errors','',$_POST); if($verr) $no($verr);   // registration fields (ACF) + data consent
             $nid=wp_insert_user(['user_login'=>$login,'user_email'=>$email,'user_pass'=>$pass,'first_name'=>$first,'last_name'=>$last,'display_name'=>trim($first.' '.$last)?:$login,'role'=>$role]);
             if(is_wp_error($nid)) $no($nid->get_error_message());
+            do_action('lddash_user_created',$nid,$_POST);
             if($gid) ld_update_group_access($nid,$gid,false); if($admin&&$cid){ ld_update_course_access($nid,$cid,false); delete_transient('lddash_cu_'.$cid); }
             if(!empty($_POST['notify'])) wp_new_user_notification($nid,null,'user');
             $ok(['msg'=>__('Account created', 'ld-pro-dashboard'),'close'=>true]);
@@ -163,7 +175,9 @@ add_action('wp_ajax_lddash',function(){
             $args=['ID'=>$target,'first_name'=>sanitize_text_field($_POST['first_name']??''),'last_name'=>sanitize_text_field($_POST['last_name']??''),'display_name'=>$display,'user_email'=>$email];
             $password=(string)($_POST['password']??'');
             if($password!==''){ if(strlen($password)<8) $no(__('Password must be at least 8 characters.', 'ld-pro-dashboard')); $args['user_pass']=$password; }
+            $verr=apply_filters('lddash_user_update_errors','',$_POST,$target); if($verr) $no($verr);   // registration fields (ACF)
             $updated=wp_update_user($args); if(is_wp_error($updated)) $no($updated->get_error_message());
+            do_action('lddash_user_updated',$target,$_POST);
             $ok(['msg'=>__('User updated', 'ld-pro-dashboard'),'close'=>true]);
         // Permanently delete a learner account (admin, or leader managing a learner in their own group).
         case 'user_delete':
@@ -180,7 +194,9 @@ add_action('wp_ajax_lddash',function(){
             $em=sanitize_email($_POST['email']??''); if(!is_email($em)) $no(__('Please enter a valid email.', 'ld-pro-dashboard')); $ex=email_exists($em); if($ex&&$ex!==$me) $no(__('This email belongs to another account.', 'ld-pro-dashboard')); $a['user_email']=$em;
             $pw=(string)($_POST['password']??''); $rel=false;
             if($pw!==''){ if(strlen($pw)<8) $no(__('Password must be at least 8 characters.', 'ld-pro-dashboard')); if($pw!==(string)($_POST['password2']??'')) $no(__('Passwords do not match.', 'ld-pro-dashboard')); $a['user_pass']=$pw; $rel=true; }
+            $verr=apply_filters('lddash_profile_save_errors','',$_POST,$me); if($verr) $no($verr);   // registration fields (ACF)
             $r=wp_update_user($a); if(is_wp_error($r)) $no($r->get_error_message());
+            do_action('lddash_profile_saved',$me,$_POST);
             if($rel){ wp_set_auth_cookie($me,true); }
             $ok(['msg'=>__('Profile updated', 'ld-pro-dashboard'),'reload'=>$rel]);
         // Generate a CSV report (site / course / group / quizzes) and return it to the browser for download.

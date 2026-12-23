@@ -78,3 +78,17 @@ Phase 1 (dashboards, groups, learners, leaders, plans post type, course pricing 
 ## 2.10.0
 - **LearnDash Groups Plus seats, automatic:** the dashboard now reads the seat total Groups Plus stores (`number_of_licenses`, written by every organization / team / add-seats purchase), with the same rules Groups Plus uses: a pool on the organization shared by all its teams, or the team's own seats when it was bought through WooCommerce; seats used across the teams, with the "Team leaders use seats" setting and leaders to exclude. Shown on group cards, the group popup and the leader dashboard; a shared organization pool is counted once in the leader's tiles.
 - The "Sells LearnDash group seats" product tick box is hidden while Groups Plus is active (Groups Plus sells the seats).
+
+## 2.11.0
+- **Registration fields on "New account" (QA #3, 4.23):** the ACF field groups shown on user registration (ACF location "User Form" = Register / Add / All), for example the cédula, are added to the dashboard's New account form and Edit user form, with the same labels, required flags and choices, and saved with ACF so the values land where the registration form saves them. Supported types: text, number, email, URL, textarea, select, radio, checkbox, true/false, date. An identity-number field (cédula, documento, NIT ...) must be unique.
+- **Data consent:** New account requires a consent checkbox linking to the Terms and conditions and the Personal data processing policy pages; the date, the confirming user and the source are saved on the account (`lddash_consent_at`, `lddash_consent_by`, `lddash_consent_source`).
+- New file: `frontend/acf-fields.php`.
+
+## 2.11.1
+- **My Profile:** shows the same ACF registration fields (e.g. cédula) with the user's values, validated and saved with ACF. A learner can fill in an empty identity number; once saved it is read-only for them (admins and group leaders can still correct it in Edit user).
+- Identity-number detection only applies to text / number fields and skips "tipo de documento" style fields.
+
+## 2.12.0
+- **My Profile:** learners can always edit their cédula (and every other ACF registration field), also when a group leader filled it in. It must still be unique across accounts.
+- **"Add by email" result (QA #4, 4.24):** the result now appears as a box at the top of the group popup's Members tab and stays until closed: learners added, already in the group, emails with no account (with a "Create new learner" button that opens New account for that group), invalid emails, and learners skipped for lack of seats. Green / amber / red by outcome. An empty box gives "Please enter at least one email."
+- Quick messages (toasts) now appear at the top centre, above chat bubbles and other widgets, so they are never hidden.
