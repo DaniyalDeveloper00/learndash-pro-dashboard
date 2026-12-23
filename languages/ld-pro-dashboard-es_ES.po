@@ -1,0 +1,3644 @@
+# Spanish (Spain) translations for LearnDash PRO Dashboard.
+# Copyright (C) 2026 Dany
+# This file is distributed under the same license as the LearnDash PRO Dashboard project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LearnDash PRO Dashboard 2.10.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 15:34+0500\n"
+"PO-Revision-Date: 2026-12-11 15:10+0500\n"
+"Last-Translator: Claude (initial translation)\n"
+"Language: es_ES\n"
+"Language-Team: Spanish (es_ES)\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: admin/config.php:30
+msgid "Please login to view the dashboard."
+msgstr "Inicia sesión para ver el panel."
+
+#: admin/config.php:31
+msgid "Here is your learning progress."
+msgstr "Aquí tienes tu progreso de aprendizaje."
+
+#: admin/config.php:32
+msgid "You are not enrolled in any courses yet."
+msgstr "Aún no estás matriculado en ningún curso."
+
+#: admin/config.php:33 frontend/sections.php:249
+msgid "No quiz attempts yet."
+msgstr "Aún no hay intentos de cuestionarios."
+
+#: admin/config.php:34 frontend/student.php:49
+msgid "Start"
+msgstr "Empezar"
+
+#: admin/config.php:35 frontend/student.php:49
+msgid "Continue"
+msgstr "Continuar"
+
+#: admin/config.php:36 frontend/sections.php:20 frontend/student.php:49
+msgid "Review"
+msgstr "Repasar"
+
+#: admin/course-pricing.php:6
+msgid "Course Purchase Pricing"
+msgstr "Precio de compra del curso"
+
+#: admin/course-pricing.php:16
+msgid "One-time course price"
+msgstr "Precio único del curso"
+
+#: admin/course-pricing.php:18 frontend/content.php:252
+#: frontend/membership.php:318
+msgid "Currency code"
+msgstr "Código de moneda"
+
+#: admin/course-pricing.php:20
+msgid "Set the individual one-time price for this course. Leave empty to disable its individual purchase price. Checkout and enrollment automation will be connected in the next phase."
+msgstr "Establece el precio único individual de este curso. Déjalo vacío para desactivar su precio de compra individual. El pago y la automatización de la matrícula se conectarán en la siguiente fase."
+
+#: admin/membership-plans.php:7 frontend/membership.php:278
+#: frontend/sections.php:26
+msgid "Membership Plans"
+msgstr "Planes de membresía"
+
+#: admin/membership-plans.php:7
+msgid "Membership Plan"
+msgstr "Plan de membresía"
+
+#: admin/membership-plans.php:7
+msgid "Add New Plan"
+msgstr "Añadir nuevo plan"
+
+#: admin/membership-plans.php:7
+msgid "Add New Membership Plan"
+msgstr "Añadir nuevo plan de membresía"
+
+#: admin/membership-plans.php:7
+msgid "Edit Membership Plan"
+msgstr "Editar plan de membresía"
+
+#: admin/membership-plans.php:7
+msgid "All Plans"
+msgstr "Todos los planes"
+
+#: admin/membership-plans.php:7
+msgid "Search Plans"
+msgstr "Buscar planes"
+
+#: admin/membership-plans.php:7
+msgid "No plans found"
+msgstr "No se encontraron planes"
+
+#: admin/membership-plans.php:13
+msgid "Plan Categories"
+msgstr "Categorías de planes"
+
+#: admin/membership-plans.php:13
+msgid "Plan Category"
+msgstr "Categoría de plan"
+
+#: admin/membership-plans.php:13
+msgid "Add New Plan Category"
+msgstr "Añadir nueva categoría de plan"
+
+#: admin/membership-plans.php:22
+msgid "Single Course"
+msgstr "Curso individual"
+
+#: admin/membership-plans.php:22
+msgid "Individual All Access"
+msgstr "Acceso total individual"
+
+#: admin/membership-plans.php:22
+msgid "Company All Access"
+msgstr "Acceso total para empresas"
+
+#: admin/membership-plans.php:29
+msgid "Membership Plan Configuration"
+msgstr "Configuración del plan de membresía"
+
+#: admin/membership-plans.php:40
+msgid "Select a category in the Plan Categories panel. Only relevant settings will be shown for that plan type. Checkout and recurring payments will be connected in a later phase."
+msgstr "Selecciona una categoría en el panel Categorías de planes. Solo se mostrarán los ajustes relevantes para ese tipo de plan. El pago y los cobros recurrentes se conectarán en una fase posterior."
+
+#: admin/membership-plans.php:44
+msgid "Billing Model"
+msgstr "Modelo de facturación"
+
+#: admin/membership-plans.php:44
+msgid "Monthly / Yearly subscription"
+msgstr "Suscripción mensual / anual"
+
+#: admin/membership-plans.php:44
+msgid "One-time payment"
+msgstr "Pago único"
+
+#: admin/membership-plans.php:45
+msgid "Currency Code"
+msgstr "Código de moneda"
+
+#: admin/membership-plans.php:45
+msgid "Example: USD, GBP, PKR. Display only at this stage."
+msgstr "Ejemplo: USD, GBP, PKR. Solo para mostrar en esta fase."
+
+#: admin/membership-plans.php:46
+msgid "Monthly Price (optional)"
+msgstr "Precio mensual (opcional)"
+
+#: admin/membership-plans.php:47
+msgid "Yearly Price (optional)"
+msgstr "Precio anual (opcional)"
+
+#: admin/membership-plans.php:48
+msgid "One-time Price"
+msgstr "Precio único"
+
+#: admin/membership-plans.php:49
+msgid "Course Access"
+msgstr "Acceso a cursos"
+
+#: admin/membership-plans.php:49
+msgid "All published courses (future courses included)"
+msgstr "Todos los cursos publicados (incluidos los futuros)"
+
+#: admin/membership-plans.php:49 frontend/membership.php:321
+msgid "Selected courses only"
+msgstr "Solo los cursos seleccionados"
+
+#: admin/membership-plans.php:50
+msgid "Select Courses"
+msgstr "Seleccionar cursos"
+
+#: admin/membership-plans.php:50
+msgid "Applies when Course Access is set to Selected courses only. Use Ctrl/Command to select multiple courses."
+msgstr "Se aplica cuando el acceso a cursos está en «Solo los cursos seleccionados». Usa Ctrl/Comando para seleccionar varios cursos."
+
+#: admin/membership-plans.php:51
+msgid "Included Employee Seats"
+msgstr "Plazas de empleados incluidas"
+
+#: admin/membership-plans.php:51
+msgid "Company plans. Group Leader is excluded from employee seat count."
+msgstr "Planes para empresas. El líder de grupo no cuenta como plaza de empleado."
+
+#: admin/membership-plans.php:52
+msgid "Additional Seat Price"
+msgstr "Precio por plaza adicional"
+
+#: admin/membership-plans.php:52
+msgid "Per extra employee seat; billing will be implemented later."
+msgstr "Por cada plaza de empleado extra; la facturación se implementará más adelante."
+
+#: admin/membership-plans.php:53
+msgid "Access Duration (Days)"
+msgstr "Duración del acceso (días)"
+
+#: admin/membership-plans.php:53
+msgid "0 = controlled by the subscription/license in a later phase."
+msgstr "0 = lo controlará la suscripción/licencia en una fase posterior."
+
+#: admin/membership-plans.php:54
+msgid "Frontend Button Label"
+msgstr "Texto del botón en la web"
+
+#: admin/membership-plans.php:54 frontend/membership.php:83
+#: frontend/membership.php:314 frontend/plans-shortcode.php:23
+msgid "Choose Plan"
+msgstr "Elegir plan"
+
+#: admin/membership-plans.php:55
+msgid "Plan Button URL (optional)"
+msgstr "URL del botón del plan (opcional)"
+
+#: admin/membership-plans.php:55
+msgid "Until checkout is connected, link this to your enquiry/contact page. If empty, frontend shows Purchase setup pending."
+msgstr "Hasta que el pago esté conectado, enlaza esto con tu página de consultas o contacto. Si está vacío, la web muestra «Configuración de compra pendiente»."
+
+#: admin/settings.php:97 frontend/shortcode.php:60
+msgid "Administrator"
+msgstr "Administrador"
+
+#: admin/settings.php:97 frontend/modals.php:109 frontend/renderers.php:64
+#: frontend/shortcode.php:60
+msgid "Group Leader"
+msgstr "Líder de grupo"
+
+#: admin/settings.php:97 frontend/ajax.php:188 frontend/ajax.php:191
+#: frontend/content.php:314 frontend/content.php:396 frontend/content.php:411
+#: frontend/modals.php:78 frontend/modals.php:80 frontend/modals.php:109
+#: frontend/renderers.php:64 frontend/reports.php:243 frontend/reports.php:295
+#: frontend/reports.php:354 frontend/reports.php:361 frontend/sections.php:106
+#: frontend/sections.php:249 frontend/shortcode.php:60
+msgid "Learner"
+msgstr "Estudiante"
+
+#: admin/settings.php:112
+msgid "Dashboard Tabs"
+msgstr "Pestañas del panel"
+
+#: admin/settings.php:113
+#, php-format
+msgid "Choose which sidebar tabs each role can see. %1$s = the group is shown; then tick only the %2$s you want inside it. %3$s = the whole group and all its children are hidden. Tabs that are not ticked are not visible and cannot be opened."
+msgstr "Elige qué pestañas de la barra lateral puede ver cada rol. %1$s = se muestra el grupo; luego marca solo las %2$s que quieras dentro de él. %3$s = se oculta todo el grupo y todas sus pestañas hijas. Las pestañas sin marcar no son visibles y no se pueden abrir."
+
+#: admin/settings.php:113
+msgid "Parent ON"
+msgstr "Padre ACTIVADO"
+
+#: admin/settings.php:113
+msgid "child tabs"
+msgstr "pestañas hijas"
+
+#: admin/settings.php:113
+msgid "Parent OFF"
+msgstr "Padre DESACTIVADO"
+
+#: admin/settings.php:134
+msgid "Enable all"
+msgstr "Activar todo"
+
+#: admin/settings.php:135
+msgid "Disable all"
+msgstr "Desactivar todo"
+
+#: admin/settings.php:138
+msgid "Main tabs"
+msgstr "Pestañas principales"
+
+#: admin/settings.php:147
+msgid "(parent)"
+msgstr "(padre)"
+
+#: admin/settings.php:157
+#, php-format, python-format
+msgid "Group Leaders: the “Learning content” group only appears when %s above is enabled."
+msgstr "Líderes de grupo: el grupo «Contenido de aprendizaje» solo aparece cuando %s está activado arriba."
+
+#: admin/settings.php:157 admin/settings.php:268
+msgid "Group Leader content access"
+msgstr "Acceso de los líderes de grupo al contenido"
+
+#: admin/settings.php:195
+msgid "LearnDash PRO Dashboard Settings"
+msgstr "Ajustes de LearnDash PRO Dashboard"
+
+#: admin/settings.php:198
+msgid "Dashboard Shortcode"
+msgstr "Shortcode del panel"
+
+#: admin/settings.php:201
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: admin/settings.php:204 admin/settings.php:213
+msgid "Copy"
+msgstr "Copiar"
+
+#: admin/settings.php:205 admin/settings.php:214
+msgid "Copied!"
+msgstr "¡Copiado!"
+
+#: admin/settings.php:206
+msgid "Paste this shortcode on any page (Elementor Shortcode widget or the normal editor) to show the dashboard."
+msgstr "Pega este shortcode en cualquier página (widget Shortcode de Elementor o el editor normal) para mostrar el panel."
+
+#: admin/settings.php:210
+msgid "Inside theme layout"
+msgstr "Dentro del diseño del tema"
+
+#: admin/settings.php:215
+msgid "Use this if you do not want the full-screen mode (dashboard stays inside your theme layout)."
+msgstr "Úsalo si no quieres el modo de pantalla completa (el panel se mantiene dentro del diseño de tu tema)."
+
+#: admin/settings.php:236
+msgid "Global Settings"
+msgstr "Ajustes globales"
+
+#: admin/settings.php:239
+msgid "Login Page"
+msgstr "Página de inicio de sesión"
+
+#: admin/settings.php:247
+msgid "— Default WordPress login —"
+msgstr "— Inicio de sesión predeterminado de WordPress —"
+
+#: admin/settings.php:251
+#, php-format, python-format
+msgid "When a user is not logged in, the dashboard shows a Login link. Select your own login page here so users do not go to the default wp-login.php. After login they are sent back via %s (your login form must support it)."
+msgstr "Cuando un usuario no ha iniciado sesión, el panel muestra un enlace de inicio de sesión. Selecciona aquí tu propia página de acceso para que los usuarios no vayan al wp-login.php predeterminado. Tras iniciar sesión se les devuelve mediante %s (tu formulario de acceso debe admitirlo)."
+
+#: admin/settings.php:255
+msgid "Logo URL"
+msgstr "URL del logotipo"
+
+#: admin/settings.php:259
+msgid "Elementor Global Colors"
+msgstr "Colores globales de Elementor"
+
+#: admin/settings.php:263
+msgid "Inherit Primary, Accent, and Text colors from Elementor Global Styles (if active)"
+msgstr "Heredar los colores primario, de acento y de texto de los estilos globales de Elementor (si están activos)"
+
+#: admin/settings.php:272
+#, php-format, python-format
+msgid "Allow Group Leaders to create and edit their %s courses, lessons, topics and quizzes from the dashboard"
+msgstr "Permitir que los líderes de grupo creen y editen sus %s cursos, lecciones, temas y cuestionarios desde el panel"
+
+#: admin/settings.php:272
+msgid "own"
+msgstr "propios"
+
+#: admin/settings.php:274
+msgid "Leaders can never see or change content created by other people. Admins always have full access."
+msgstr "Los líderes nunca pueden ver ni modificar contenido creado por otras personas. Los administradores siempre tienen acceso completo."
+
+#: admin/settings.php:281
+msgid "Colors"
+msgstr "Colores"
+
+#: admin/settings.php:285
+msgid "Primary Color"
+msgstr "Color primario"
+
+#: admin/settings.php:285
+msgid "Primary Dark"
+msgstr "Primario oscuro"
+
+#: admin/settings.php:285
+msgid "Accent Color"
+msgstr "Color de acento"
+
+#: admin/settings.php:286
+msgid "Success"
+msgstr "Éxito"
+
+#: admin/settings.php:286
+msgid "Warning"
+msgstr "Advertencia"
+
+#: admin/settings.php:286
+msgid "Danger"
+msgstr "Peligro"
+
+#: admin/settings.php:287
+msgid "Sidebar Background"
+msgstr "Fondo de la barra lateral"
+
+#: admin/settings.php:287
+msgid "Sidebar Text"
+msgstr "Texto de la barra lateral"
+
+#: admin/settings.php:288
+msgid "Page Background"
+msgstr "Fondo de la página"
+
+#: admin/settings.php:288
+msgid "Card Background"
+msgstr "Fondo de las tarjetas"
+
+#: admin/settings.php:289
+msgid "Global Text"
+msgstr "Texto global"
+
+#: admin/settings.php:289
+msgid "Muted Text"
+msgstr "Texto atenuado"
+
+#: admin/settings.php:289
+msgid "Borders"
+msgstr "Bordes"
+
+#: admin/settings.php:299
+msgid "Global Texts"
+msgstr "Textos globales"
+
+#: admin/settings.php:303
+msgid "Login Message"
+msgstr "Mensaje de inicio de sesión"
+
+#: admin/settings.php:304
+msgid "Student Welcome Text"
+msgstr "Texto de bienvenida del estudiante"
+
+#: admin/settings.php:305
+msgid "Empty Courses Message"
+msgstr "Mensaje de sin cursos"
+
+#: admin/settings.php:306
+msgid "No Quiz Attempts Message"
+msgstr "Mensaje de sin intentos de cuestionario"
+
+#: admin/settings.php:307
+msgid "Start Course Button"
+msgstr "Botón Empezar curso"
+
+#: admin/settings.php:308
+msgid "Continue Course Button"
+msgstr "Botón Continuar curso"
+
+#: admin/settings.php:309
+msgid "Review Course Button"
+msgstr "Botón Repasar curso"
+
+#: frontend/achievements.php:15
+msgid "Please log in to view your achievements."
+msgstr "Inicia sesión para ver tus logros."
+
+#: frontend/achievements.php:23 frontend/sections.php:30
+#: frontend/sections.php:37 frontend/sections.php:39
+msgid "Achievements"
+msgstr "Logros"
+
+#: frontend/achievements.php:23
+msgid "Your earned badges, achievement points and learner leaderboard."
+msgstr "Tus insignias obtenidas, puntos de logro y clasificación de estudiantes."
+
+#: frontend/achievements.php:27
+msgid "Total points"
+msgstr "Puntos totales"
+
+#: frontend/achievements.php:32 frontend/achievements.php:36
+msgid "My Achievements"
+msgstr "Mis logros"
+
+#: frontend/achievements.php:37
+msgid "The official LearnDash Achievements add-on is not active. Activate it to display earned badges and achievement details here."
+msgstr "El complemento oficial LearnDash Achievements no está activo. Actívalo para mostrar aquí las insignias obtenidas y los detalles de logros."
+
+#: frontend/achievements.php:44 frontend/achievements.php:46
+msgid "Course Points"
+msgstr "Puntos del curso"
+
+#: frontend/achievements.php:47
+msgid "points earned"
+msgstr "puntos obtenidos"
+
+#: frontend/achievements.php:51
+msgid "Achievement Leaderboard"
+msgstr "Clasificación de logros"
+
+#: frontend/ajax.php:16 frontend/modals.php:78 frontend/renderers.php:15
+#: frontend/renderers.php:45 frontend/reports.php:207 frontend/reports.php:209
+#: frontend/reports.php:243 frontend/reports.php:259 frontend/reports.php:351
+#: frontend/reports.php:354 frontend/sections.php:92 frontend/sections.php:143
+#: frontend/sections.php:157 frontend/student.php:46
+msgid "Completed"
+msgstr "Completado"
+
+#: frontend/ajax.php:16 frontend/renderers.php:15 frontend/renderers.php:45
+#: frontend/reports.php:209 frontend/reports.php:243 frontend/reports.php:259
+#: frontend/reports.php:351 frontend/reports.php:354 frontend/sections.php:92
+#: frontend/sections.php:143 frontend/sections.php:157 frontend/student.php:46
+msgid "In progress"
+msgstr "En curso"
+
+#: frontend/ajax.php:16 frontend/renderers.php:15 frontend/reports.php:209
+#: frontend/reports.php:243 frontend/reports.php:259 frontend/reports.php:351
+#: frontend/reports.php:354 frontend/sections.php:157 frontend/student.php:46
+msgid "Not started"
+msgstr "Sin empezar"
+
+#: frontend/ajax.php:35
+msgid "LearnDash is not active."
+msgstr "LearnDash no está activo."
+
+#: frontend/ajax.php:39 frontend/ajax.php:42 frontend/content.php:309
+#: frontend/content.php:428 frontend/membership.php:342 frontend/modals.php:13
+#: frontend/notifications.php:162 frontend/notifications.php:167
+#: frontend/notifications.php:172 frontend/reports.php:344
+#: frontend/reports.php:348 frontend/seats.php:288
+msgid "Permission denied."
+msgstr "Permiso denegado."
+
+#: frontend/ajax.php:63
+msgid "Add group leader"
+msgstr "Añadir líder de grupo"
+
+#: frontend/ajax.php:63
+msgid "Search for a user — they will be granted the Group Leader role."
+msgstr "Busca un usuario: se le concederá el rol de líder de grupo."
+
+#: frontend/ajax.php:71 frontend/content.php:286
+msgid "Add"
+msgstr "Añadir"
+
+#: frontend/ajax.php:73 frontend/renderers.php:60
+msgid "No users found."
+msgstr "No se encontraron usuarios."
+
+#: frontend/ajax.php:78 frontend/content.php:204 frontend/reports.php:209
+#: frontend/reports.php:351
+msgid "Enrolled"
+msgstr "Matriculado"
+
+#: frontend/ajax.php:78
+msgid "Unenrolled"
+msgstr "Desmatriculado"
+
+#: frontend/ajax.php:84
+msgid "Course assigned"
+msgstr "Curso asignado"
+
+#: frontend/ajax.php:84
+msgid "Course removed"
+msgstr "Curso eliminado"
+
+#: frontend/ajax.php:87
+msgid "Progress reset"
+msgstr "Progreso reiniciado"
+
+#: frontend/ajax.php:91 frontend/content.php:513
+msgid "Name is required."
+msgstr "El nombre es obligatorio."
+
+#: frontend/ajax.php:95
+msgid "Group saved"
+msgstr "Grupo guardado"
+
+#: frontend/ajax.php:95
+msgid "Group created"
+msgstr "Grupo creado"
+
+#: frontend/ajax.php:98
+msgid "Group deleted"
+msgstr "Grupo eliminado"
+
+#: frontend/ajax.php:105
+msgid "Added to group"
+msgstr "Añadido al grupo"
+
+#: frontend/ajax.php:105
+msgid "Removed from group"
+msgstr "Eliminado del grupo"
+
+#: frontend/ajax.php:117
+#, php-format, python-format
+msgid "%d added"
+msgstr "%d añadidos"
+
+#: frontend/ajax.php:117
+#, php-format, python-format
+msgid "%d skipped: seat limit reached (request more seats in Membership)"
+msgstr "%d omitidos: límite de plazas alcanzado (solicita más plazas en Membresía)"
+
+#: frontend/ajax.php:117
+#, php-format, python-format
+msgid "not found: %s"
+msgstr "no encontrados: %s"
+
+#: frontend/ajax.php:120 frontend/ajax.php:127 frontend/ajax.php:130
+#: frontend/ajax.php:156 frontend/ajax.php:172 frontend/membership.php:159
+#: frontend/modals.php:28 frontend/modals.php:48 frontend/modals.php:98
+#: frontend/renderers.php:41
+msgid "User not found."
+msgstr "Usuario no encontrado."
+
+#: frontend/ajax.php:123 frontend/ajax.php:135 frontend/content.php:487
+#: frontend/sections.php:106
+msgid "Updated"
+msgstr "Actualizado"
+
+#: frontend/ajax.php:127
+msgid "Group Leader role granted"
+msgstr "Rol de líder de grupo concedido"
+
+#: frontend/ajax.php:132
+msgid "Leader role removed"
+msgstr "Rol de líder eliminado"
+
+#: frontend/ajax.php:139 frontend/ajax.php:159 frontend/ajax.php:180
+msgid "Please enter a valid email."
+msgstr "Introduce un correo electrónico válido."
+
+#: frontend/ajax.php:139
+msgid "This email is already registered."
+msgstr "Este correo electrónico ya está registrado."
+
+#: frontend/ajax.php:145
+msgid "Please select a group."
+msgstr "Selecciona un grupo."
+
+#: frontend/ajax.php:146
+msgid "Seat limit reached for this company. Request more seats in the Membership page."
+msgstr "Se alcanzó el límite de plazas de esta empresa. Solicita más plazas en la página Membresía."
+
+#: frontend/ajax.php:151
+msgid "Account created"
+msgstr "Cuenta creada"
+
+#: frontend/ajax.php:157 frontend/modals.php:49
+msgid "This account role cannot be edited here."
+msgstr "El rol de esta cuenta no se puede editar aquí."
+
+#: frontend/ajax.php:160 frontend/ajax.php:180
+msgid "This email belongs to another account."
+msgstr "Este correo electrónico pertenece a otra cuenta."
+
+#: frontend/ajax.php:162
+msgid "Display name is required."
+msgstr "El nombre para mostrar es obligatorio."
+
+#: frontend/ajax.php:165 frontend/ajax.php:182
+msgid "Password must be at least 8 characters."
+msgstr "La contraseña debe tener al menos 8 caracteres."
+
+#: frontend/ajax.php:167
+msgid "User updated"
+msgstr "Usuario actualizado"
+
+#: frontend/ajax.php:173
+msgid "Only learner accounts can be deleted here."
+msgstr "Aquí solo se pueden eliminar cuentas de estudiante."
+
+#: frontend/ajax.php:175
+msgid "The user could not be deleted."
+msgstr "No se pudo eliminar el usuario."
+
+#: frontend/ajax.php:176
+msgid "User deleted"
+msgstr "Usuario eliminado"
+
+#: frontend/ajax.php:182
+msgid "Passwords do not match."
+msgstr "Las contraseñas no coinciden."
+
+#: frontend/ajax.php:185
+msgid "Profile updated"
+msgstr "Perfil actualizado"
+
+#: frontend/ajax.php:188 frontend/modals.php:39 frontend/reports.php:259
+#: frontend/reports.php:333 frontend/reports.php:358
+msgid "Group"
+msgstr "Grupo"
+
+#: frontend/ajax.php:188 frontend/modals.php:54 frontend/modals.php:108
+#: frontend/reports.php:354 frontend/sections.php:198
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: frontend/ajax.php:188 frontend/ajax.php:191 frontend/content.php:31
+#: frontend/content.php:204 frontend/content.php:254 frontend/modals.php:36
+#: frontend/renderers.php:34 frontend/reports.php:209 frontend/reports.php:295
+#: frontend/reports.php:332 frontend/reports.php:333 frontend/reports.php:351
+#: frontend/reports.php:361 frontend/sections.php:106 frontend/sections.php:249
+msgid "Course"
+msgstr "Curso"
+
+#: frontend/ajax.php:188
+msgid "Progress %"
+msgstr "Progreso %"
+
+#: frontend/ajax.php:188
+msgid "Steps done"
+msgstr "Pasos completados"
+
+#: frontend/ajax.php:188
+msgid "Total steps"
+msgstr "Pasos totales"
+
+#: frontend/ajax.php:188 frontend/content.php:205 frontend/content.php:247
+#: frontend/content.php:396 frontend/content.php:411 frontend/content.php:419
+#: frontend/membership.php:304 frontend/membership.php:318
+#: frontend/seats.php:272 frontend/sections.php:106 frontend/woocommerce.php:37
+#: frontend/woocommerce.php:76 frontend/woocommerce.php:138
+#: frontend/woocommerce.php:141 frontend/woocommerce.php:151
+msgid "Status"
+msgstr "Estado"
+
+#: frontend/ajax.php:188
+msgid "Completed on"
+msgstr "Completado el"
+
+#: frontend/ajax.php:191 frontend/content.php:32 frontend/content.php:283
+#: frontend/content.php:302 frontend/renderers.php:32 frontend/renderers.php:34
+#: frontend/sections.php:249
+msgid "Quiz"
+msgstr "Cuestionario"
+
+#: frontend/ajax.php:191 frontend/quiz-detail.php:143 frontend/renderers.php:34
+#: frontend/sections.php:249
+msgid "Score"
+msgstr "Puntuación"
+
+#: frontend/ajax.php:191
+msgid "Percent"
+msgstr "Porcentaje"
+
+#: frontend/ajax.php:191 frontend/quiz-detail.php:144 frontend/renderers.php:34
+#: frontend/sections.php:249
+msgid "Result"
+msgstr "Resultado"
+
+#: frontend/ajax.php:191 frontend/content.php:419 frontend/renderers.php:34
+#: frontend/sections.php:249 frontend/woocommerce.php:37
+#: frontend/woocommerce.php:141 frontend/woocommerce.php:151
+msgid "Date"
+msgstr "Fecha"
+
+#: frontend/ajax.php:191 frontend/quiz-detail.php:144 frontend/renderers.php:32
+#: frontend/sections.php:246
+msgid "Passed"
+msgstr "Aprobado"
+
+#: frontend/ajax.php:191 frontend/quiz-detail.php:144 frontend/renderers.php:32
+#: frontend/sections.php:246
+msgid "Failed"
+msgstr "Suspendido"
+
+#: frontend/ajax.php:198 frontend/content.php:497
+msgid "Unknown action."
+msgstr "Acción desconocida."
+
+#: frontend/content.php:31 frontend/membership.php:279 frontend/modals.php:77
+#: frontend/modals.php:85 frontend/renderers.php:47 frontend/renderers.php:68
+#: frontend/reports.php:207 frontend/reports.php:243 frontend/reports.php:259
+#: frontend/reports.php:354 frontend/reports.php:358 frontend/sections.php:98
+#: frontend/sections.php:127 frontend/sections.php:211
+msgid "Courses"
+msgstr "Cursos"
+
+#: frontend/content.php:31 frontend/content.php:257 frontend/content.php:292
+#: frontend/content.php:396
+msgid "Lesson"
+msgstr "Lección"
+
+#: frontend/content.php:31 frontend/reports.php:332
+msgid "Lessons"
+msgstr "Lecciones"
+
+#: frontend/content.php:31 frontend/content.php:293
+msgid "Topic"
+msgstr "Tema"
+
+#: frontend/content.php:31 frontend/reports.php:332
+msgid "Topics"
+msgstr "Temas"
+
+#: frontend/content.php:32 frontend/reports.php:173 frontend/reports.php:332
+#: frontend/student.php:13
+msgid "Quizzes"
+msgstr "Cuestionarios"
+
+#: frontend/content.php:32
+msgid "Question"
+msgstr "Pregunta"
+
+#: frontend/content.php:32
+msgid "Questions"
+msgstr "Preguntas"
+
+#: frontend/content.php:32 frontend/content.php:251 frontend/renderers.php:21
+#: frontend/student.php:49
+msgid "Certificate"
+msgstr "Certificado"
+
+#: frontend/content.php:32 frontend/renderers.php:45 frontend/sections.php:39
+#: frontend/sections.php:143 frontend/sections.php:171
+msgid "Certificates"
+msgstr "Certificados"
+
+#: frontend/content.php:40 frontend/content.php:200
+msgid "(no title)"
+msgstr "(sin título)"
+
+#: frontend/content.php:163
+msgid "You cannot add content to that course."
+msgstr "No puedes añadir contenido a ese curso."
+
+#: frontend/content.php:166
+msgid "The selected lesson was not found in that course."
+msgstr "La lección seleccionada no se encontró en ese curso."
+
+#: frontend/content.php:167
+msgid "LearnDash could not save the course steps — open the LearnDash Course Builder once."
+msgstr "LearnDash no pudo guardar los pasos del curso: abre una vez el Course Builder de LearnDash."
+
+#: frontend/content.php:172
+msgid "— Not attached —"
+msgstr "— Sin adjuntar —"
+
+#: frontend/content.php:174
+#, php-format, python-format
+msgid "Course: %s"
+msgstr "Curso: %s"
+
+#: frontend/content.php:175
+#, php-format
+msgid "Lesson: %1$s (%2$s)"
+msgstr "Lección: %1$s (%2$s)"
+
+#: frontend/content.php:186 frontend/content.php:212 frontend/content.php:347
+#: frontend/membership.php:271 frontend/membership.php:285
+#: frontend/sections.php:70
+msgid "Not available."
+msgstr "No disponible."
+
+#: frontend/content.php:189 frontend/content.php:419
+msgid "Nothing here yet."
+msgstr "Todavía no hay nada aquí."
+
+#: frontend/content.php:198 frontend/content.php:282 frontend/content.php:349
+#: frontend/membership.php:276
+msgid "Edit"
+msgstr "Editar"
+
+#: frontend/content.php:199
+msgid "LearnDash editor"
+msgstr "Editor de LearnDash"
+
+#: frontend/content.php:201 frontend/content.php:418
+#: frontend/notifications.php:81 frontend/reports.php:255
+msgid "Open"
+msgstr "Abrir"
+
+#: frontend/content.php:201
+#, php-format, python-format
+msgid "Move this %s to trash?"
+msgstr "¿Mover a la papelera este elemento (%s)?"
+
+#: frontend/content.php:204 frontend/content.php:319 frontend/renderers.php:68
+#: frontend/sections.php:24 frontend/sections.php:98 frontend/sections.php:215
+#: frontend/sections.php:237
+msgid "Groups"
+msgstr "Grupos"
+
+#: frontend/content.php:204
+msgid "Steps"
+msgstr "Pasos"
+
+#: frontend/content.php:204
+msgid "Price"
+msgstr "Precio"
+
+#: frontend/content.php:205
+msgid "Author"
+msgstr "Autor"
+
+#: frontend/content.php:207
+#, php-format, python-format
+msgid "%d total"
+msgstr "%d en total"
+
+#: frontend/content.php:213
+msgid "Quiz settings and questions are built in the LearnDash quiz editor (button on each row). Here you can rename, publish and attach quizzes to courses."
+msgstr "Los ajustes y las preguntas del cuestionario se crean en el editor de cuestionarios de LearnDash (botón en cada fila). Aquí puedes renombrar, publicar y adjuntar cuestionarios a cursos."
+
+#: frontend/content.php:213
+msgid "Questions are created and edited in the LearnDash question editor."
+msgstr "Las preguntas se crean y editan en el editor de preguntas de LearnDash."
+
+#: frontend/content.php:213
+msgid "Certificate content supports LearnDash shortcodes such as [usermeta field=\"display_name\"] and [courseinfo show=\"course_title\"]."
+msgstr "El contenido del certificado admite shortcodes de LearnDash como [usermeta field=\"display_name\"] y [courseinfo show=\"course_title\"]."
+
+#: frontend/content.php:214 frontend/content.php:331 frontend/content.php:350
+#: frontend/content.php:360
+#, php-format, python-format
+msgid "New %s"
+msgstr "Nuevo: %s"
+
+#: frontend/content.php:214
+msgid "New quiz (LearnDash editor)"
+msgstr "Nuevo cuestionario (editor de LearnDash)"
+
+#: frontend/content.php:215
+#, php-format, python-format
+msgid "Create, edit and organise %s without leaving the dashboard."
+msgstr "Crea, edita y organiza %s sin salir del panel."
+
+#: frontend/content.php:216
+#, php-format, python-format
+msgid "Search %s..."
+msgstr "Buscar %s..."
+
+#: frontend/content.php:243 frontend/content.php:438
+msgid "Unknown type."
+msgstr "Tipo desconocido."
+
+#: frontend/content.php:245
+#, php-format, python-format
+msgid "%s title"
+msgstr "Título (%s)"
+
+#: frontend/content.php:245
+msgid "Description / content (HTML allowed)"
+msgstr "Descripción / contenido (se permite HTML)"
+
+#: frontend/content.php:246
+msgid "Short excerpt"
+msgstr "Extracto breve"
+
+#: frontend/content.php:247 frontend/membership.php:318
+msgid "Published"
+msgstr "Publicado"
+
+#: frontend/content.php:247 frontend/membership.php:318
+msgid "Draft"
+msgstr "Borrador"
+
+#: frontend/content.php:247 frontend/quiz-detail.php:124
+#: frontend/quiz-detail.php:144
+msgid "Pending review"
+msgstr "Pendiente de revisión"
+
+#: frontend/content.php:247 frontend/membership.php:318
+msgid "Private"
+msgstr "Privado"
+
+#: frontend/content.php:249
+msgid "— No certificate —"
+msgstr "— Sin certificado —"
+
+#: frontend/content.php:251
+msgid "Access mode"
+msgstr "Modo de acceso"
+
+#: frontend/content.php:251
+msgid "Closed (only enrolled)"
+msgstr "Cerrado (solo matriculados)"
+
+#: frontend/content.php:251
+msgid "Open (for everyone)"
+msgstr "Abierto (para todos)"
+
+#: frontend/content.php:251
+msgid "Free (enroll button)"
+msgstr "Gratuito (botón de matrícula)"
+
+#: frontend/content.php:252
+msgid "One-time price (for plans / pricing)"
+msgstr "Precio único (para planes / precios)"
+
+#: frontend/content.php:252
+msgid "e.g. 49.00"
+msgstr "p. ej. 49.00"
+
+#: frontend/content.php:254 frontend/modals.php:112
+msgid "— No course —"
+msgstr "— Sin curso —"
+
+#: frontend/content.php:257
+msgid "Attach to"
+msgstr "Adjuntar a"
+
+#: frontend/content.php:260
+msgid "Page size"
+msgstr "Tamaño de página"
+
+#: frontend/content.php:260
+msgid "Letter"
+msgstr "Carta"
+
+#: frontend/content.php:260
+msgid "Orientation"
+msgstr "Orientación"
+
+#: frontend/content.php:260
+msgid "Landscape"
+msgstr "Horizontal"
+
+#: frontend/content.php:260
+msgid "Portrait"
+msgstr "Vertical"
+
+#: frontend/content.php:263
+msgid "Allow assignment upload in this lesson"
+msgstr "Permitir subir tareas en esta lección"
+
+#: frontend/content.php:263
+msgid "Auto-approve assignments"
+msgstr "Aprobar tareas automáticamente"
+
+#: frontend/content.php:266
+msgid "Featured image"
+msgstr "Imagen destacada"
+
+#: frontend/content.php:266
+msgid "Remove current image"
+msgstr "Quitar la imagen actual"
+
+#: frontend/content.php:269 frontend/content.php:359 frontend/modals.php:56
+#: frontend/modals.php:67 frontend/sections.php:200
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: frontend/content.php:269
+#, php-format, python-format
+msgid "Create %s"
+msgstr "Crear: %s"
+
+#: frontend/content.php:269
+msgid "Move to trash?"
+msgstr "¿Mover a la papelera?"
+
+#: frontend/content.php:269 frontend/modals.php:67
+#: frontend/notifications.php:83
+msgid "Delete"
+msgstr "Eliminar"
+
+#: frontend/content.php:282
+msgid "Move up"
+msgstr "Subir"
+
+#: frontend/content.php:282
+msgid "Move down"
+msgstr "Bajar"
+
+#: frontend/content.php:282
+msgid "Remove from course"
+msgstr "Quitar del curso"
+
+#: frontend/content.php:287
+msgid "or attach existing"
+msgstr "o adjuntar uno existente"
+
+#: frontend/content.php:287 frontend/content.php:296 frontend/content.php:302
+msgid "Attach"
+msgstr "Adjuntar"
+
+#: frontend/content.php:295
+msgid "Add to this lesson"
+msgstr "Añadir a esta lección"
+
+#: frontend/content.php:295
+msgid "New topic"
+msgstr "Nuevo tema"
+
+#: frontend/content.php:295
+msgid "Topic title"
+msgstr "Título del tema"
+
+#: frontend/content.php:295
+msgid "Choose a topic"
+msgstr "Elige un tema"
+
+#: frontend/content.php:296
+msgid "Attach a quiz to this lesson"
+msgstr "Adjuntar un cuestionario a esta lección"
+
+#: frontend/content.php:296 frontend/content.php:302
+msgid "Choose a quiz"
+msgstr "Elige un cuestionario"
+
+#: frontend/content.php:299
+msgid "No lessons yet — add the first one below."
+msgstr "Aún no hay lecciones: añade la primera abajo."
+
+#: frontend/content.php:301
+msgid "Add a lesson"
+msgstr "Añadir una lección"
+
+#: frontend/content.php:301
+msgid "New lesson"
+msgstr "Nueva lección"
+
+#: frontend/content.php:301
+msgid "Lesson title"
+msgstr "Título de la lección"
+
+#: frontend/content.php:301
+msgid "Choose a lesson"
+msgstr "Elige una lección"
+
+#: frontend/content.php:302
+msgid "Attach a quiz at course level"
+msgstr "Adjuntar un cuestionario a nivel de curso"
+
+#: frontend/content.php:303
+msgid "Reorder with the arrows. New quizzes and questions are built in the LearnDash quiz editor, then attached here."
+msgstr "Reordena con las flechas. Los cuestionarios y preguntas nuevos se crean en el editor de cuestionarios de LearnDash y luego se adjuntan aquí."
+
+#: frontend/content.php:309
+msgid "Course not found."
+msgstr "Curso no encontrado."
+
+#: frontend/content.php:310 frontend/sections.php:96
+msgid "New course"
+msgstr "Nuevo curso"
+
+#: frontend/content.php:311
+msgid "Details"
+msgstr "Detalles"
+
+#: frontend/content.php:311
+msgid "Builder"
+msgstr "Constructor"
+
+#: frontend/content.php:313
+msgid "Unenroll learner?"
+msgstr "¿Desmatricular al estudiante?"
+
+#: frontend/content.php:313 frontend/modals.php:36
+msgid "Unenroll"
+msgstr "Desmatricular"
+
+#: frontend/content.php:314 frontend/reports.php:259 frontend/reports.php:358
+#: frontend/sections.php:24 frontend/sections.php:34 frontend/sections.php:127
+#: frontend/sections.php:223
+msgid "Learners"
+msgstr "Estudiantes"
+
+#: frontend/content.php:314
+#, php-format, python-format
+msgid "Enrolled learners (%d)"
+msgstr "Estudiantes matriculados (%d)"
+
+#: frontend/content.php:314
+msgid "Progress"
+msgstr "Progreso"
+
+#: frontend/content.php:314
+msgid "No learners enrolled."
+msgstr "No hay estudiantes matriculados."
+
+#: frontend/content.php:317
+#, php-format, python-format
+msgid "%d member"
+msgid_plural "%d members"
+msgstr[0] "%d miembro"
+msgstr[1] "%d miembros"
+
+#: frontend/content.php:317 frontend/modals.php:73 frontend/modals.php:82
+#: frontend/modals.php:87 frontend/modals.php:100
+msgid "Remove"
+msgstr "Quitar"
+
+#: frontend/content.php:319
+#, php-format, python-format
+msgid "Assigned groups (%d)"
+msgstr "Grupos asignados (%d)"
+
+#: frontend/content.php:319
+msgid "No group assigned."
+msgstr "Ningún grupo asignado."
+
+#: frontend/content.php:319
+msgid "Add group"
+msgstr "Añadir grupo"
+
+#: frontend/content.php:319 frontend/modals.php:84 frontend/modals.php:100
+msgid "Assign"
+msgstr "Asignar"
+
+#: frontend/content.php:330
+msgid "Questions are edited in the LearnDash question editor."
+msgstr "Las preguntas se editan en el editor de preguntas de LearnDash."
+
+#: frontend/content.php:330
+msgid "Open in LearnDash editor"
+msgstr "Abrir en el editor de LearnDash"
+
+#: frontend/content.php:349
+msgid "Delete this term?"
+msgstr "¿Eliminar este término?"
+
+#: frontend/content.php:350
+#, php-format, python-format
+msgid "Manage %s used by your learning content."
+msgstr "Gestiona los %s usados por tu contenido de aprendizaje."
+
+#: frontend/content.php:351
+msgid "Filter..."
+msgstr "Filtrar..."
+
+#: frontend/content.php:351 frontend/content.php:358
+msgid "Name"
+msgstr "Nombre"
+
+#: frontend/content.php:351
+msgid "Slug"
+msgstr "Slug"
+
+#: frontend/content.php:351 frontend/content.php:359 frontend/modals.php:66
+msgid "Description"
+msgstr "Descripción"
+
+#: frontend/content.php:351
+msgid "Count"
+msgstr "Recuento"
+
+#: frontend/content.php:351
+msgid "No terms yet."
+msgstr "Aún no hay términos."
+
+#: frontend/content.php:356
+msgid "Term not found."
+msgstr "Término no encontrado."
+
+#: frontend/content.php:357
+msgid "— None —"
+msgstr "— Ninguno —"
+
+#: frontend/content.php:358
+msgid "Slug (optional)"
+msgstr "Slug (opcional)"
+
+#: frontend/content.php:359
+msgid "Parent"
+msgstr "Superior"
+
+#: frontend/content.php:359
+msgid "Create"
+msgstr "Crear"
+
+#: frontend/content.php:360
+#, php-format, python-format
+msgid "Edit %s"
+msgstr "Editar: %s"
+
+#: frontend/content.php:384 frontend/content.php:395 frontend/sections.php:20
+msgid "Assignments"
+msgstr "Tareas"
+
+#: frontend/content.php:384
+msgid "LearnDash assignments are not available."
+msgstr "Las tareas de LearnDash no están disponibles."
+
+#: frontend/content.php:390 frontend/quiz-detail.php:144
+msgid "Points"
+msgstr "Puntos"
+
+#: frontend/content.php:390 frontend/membership.php:289
+msgid "Approve"
+msgstr "Aprobar"
+
+#: frontend/content.php:391
+msgid "Delete this assignment?"
+msgstr "¿Eliminar esta tarea?"
+
+#: frontend/content.php:392
+msgid "Download file"
+msgstr "Descargar archivo"
+
+#: frontend/content.php:392 frontend/content.php:395
+msgid "Approved"
+msgstr "Aprobado"
+
+#: frontend/content.php:392 frontend/content.php:395
+#: frontend/membership.php:303
+msgid "Pending"
+msgstr "Pendiente"
+
+#: frontend/content.php:392
+#, php-format, python-format
+msgid "%s pts"
+msgstr "%s pts"
+
+#: frontend/content.php:395
+msgid "Review files submitted by your learners."
+msgstr "Revisa los archivos enviados por tus estudiantes."
+
+#: frontend/content.php:395 frontend/content.php:410
+#: frontend/membership.php:303 frontend/notifications.php:189
+#: frontend/sections.php:157
+msgid "All"
+msgstr "Todos"
+
+#: frontend/content.php:396
+msgid "Assignment"
+msgstr "Tarea"
+
+#: frontend/content.php:396 frontend/content.php:411
+msgid "Submitted"
+msgstr "Enviado"
+
+#: frontend/content.php:396
+msgid "No assignments found."
+msgstr "No se encontraron tareas."
+
+#: frontend/content.php:401 frontend/content.php:410 frontend/sections.php:20
+msgid "Essays"
+msgstr "Ensayos"
+
+#: frontend/content.php:401
+msgid "LearnDash essay questions are not available."
+msgstr "Las preguntas de ensayo de LearnDash no están disponibles."
+
+#: frontend/content.php:407 frontend/content.php:410
+msgid "Graded"
+msgstr "Calificado"
+
+#: frontend/content.php:407 frontend/content.php:410
+msgid "Needs grading"
+msgstr "Pendiente de calificar"
+
+#: frontend/content.php:407 frontend/modals.php:72 frontend/quiz-detail.php:20
+#: frontend/reports.php:239 frontend/sections.php:105 frontend/sections.php:130
+#: frontend/woocommerce.php:87
+msgid "View"
+msgstr "Ver"
+
+#: frontend/content.php:407
+msgid "Grade"
+msgstr "Calificar"
+
+#: frontend/content.php:410
+msgid "Essay answers submitted in quizzes."
+msgstr "Respuestas de ensayo enviadas en cuestionarios."
+
+#: frontend/content.php:411
+msgid "Answer"
+msgstr "Respuesta"
+
+#: frontend/content.php:411
+msgid "No essays found."
+msgstr "No se encontraron ensayos."
+
+#: frontend/content.php:411
+msgid "Grading opens the LearnDash essay screen so quiz scores and progress are updated exactly as LearnDash expects."
+msgstr "Al calificar se abre la pantalla de ensayos de LearnDash para que las puntuaciones de los cuestionarios y el progreso se actualicen exactamente como LearnDash espera."
+
+#: frontend/content.php:416
+msgid "Not available on this site."
+msgstr "No disponible en este sitio."
+
+#: frontend/content.php:419 frontend/notifications.php:194
+msgid "Title"
+msgstr "Título"
+
+#: frontend/content.php:419 frontend/renderers.php:68
+msgid "User"
+msgstr "Usuario"
+
+#: frontend/content.php:421 frontend/sections.php:28 frontend/sections.php:36
+#: frontend/sections.php:41
+msgid "Orders"
+msgstr "Pedidos"
+
+#: frontend/content.php:421
+msgid "LearnDash orders (read only)."
+msgstr "Pedidos de LearnDash (solo lectura)."
+
+#: frontend/content.php:422 frontend/sections.php:27
+msgid "Coupons"
+msgstr "Cupones"
+
+#: frontend/content.php:422
+msgid "LearnDash coupons (read only)."
+msgstr "Cupones de LearnDash (solo lectura)."
+
+#: frontend/content.php:441 frontend/notifications.php:164
+msgid "Title is required."
+msgstr "El título es obligatorio."
+
+#: frontend/content.php:450
+msgid "Featured image must be an image file."
+msgstr "La imagen destacada debe ser un archivo de imagen."
+
+#: frontend/content.php:471
+#, php-format, python-format
+msgid "Saved, but: %s"
+msgstr "Guardado, pero: %s"
+
+#: frontend/content.php:472
+#, php-format, python-format
+msgid "%s saved"
+msgstr "%s guardado"
+
+#: frontend/content.php:473
+msgid "Course created"
+msgstr "Curso creado"
+
+#: frontend/content.php:474
+#, php-format, python-format
+msgid "%s created"
+msgstr "%s creado"
+
+#: frontend/content.php:481
+msgid "Moved to trash"
+msgstr "Movido a la papelera"
+
+#: frontend/content.php:489
+msgid "Please type a title."
+msgstr "Escribe un título."
+
+#: frontend/content.php:491 frontend/content.php:494
+msgid "Parent lesson not found."
+msgstr "Lección superior no encontrada."
+
+#: frontend/content.php:491
+msgid "Lesson added"
+msgstr "Lección añadida"
+
+#: frontend/content.php:491
+msgid "Topic added"
+msgstr "Tema añadido"
+
+#: frontend/content.php:493
+msgid "Please choose an item to attach."
+msgstr "Elige un elemento para adjuntar."
+
+#: frontend/content.php:494
+msgid "Attached"
+msgstr "Adjuntado"
+
+#: frontend/content.php:495
+msgid "Removed from course"
+msgstr "Quitado del curso"
+
+#: frontend/content.php:496
+msgid "Order updated"
+msgstr "Orden actualizado"
+
+#: frontend/content.php:498
+msgid "LearnDash could not save the course steps — open the LearnDash Course Builder once and try again."
+msgstr "LearnDash no pudo guardar los pasos del curso: abre una vez el Course Builder de LearnDash y vuelve a intentarlo."
+
+#: frontend/content.php:505
+msgid "Could not approve this assignment."
+msgstr "No se pudo aprobar esta tarea."
+
+#: frontend/content.php:505
+msgid "Assignment approved"
+msgstr "Tarea aprobada"
+
+#: frontend/content.php:508
+msgid "Assignment deleted"
+msgstr "Tarea eliminada"
+
+#: frontend/content.php:516
+msgid "Saved"
+msgstr "Guardado"
+
+#: frontend/content.php:516
+msgid "Created"
+msgstr "Creado"
+
+#: frontend/content.php:519
+msgid "Deleted"
+msgstr "Eliminado"
+
+#: frontend/export.php:18
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+#: frontend/export.php:18
+msgid "Export Excel"
+msgstr "Exportar Excel"
+
+#: frontend/helpers.php:94
+msgid "Search user by name / email..."
+msgstr "Buscar usuario por nombre / correo..."
+
+#: frontend/membership.php:80 frontend/membership.php:264
+#: frontend/plans-shortcode.php:22 frontend/sections.php:37
+#: frontend/sections.php:40
+msgid "Membership"
+msgstr "Membresía"
+
+#: frontend/membership.php:104
+#, php-format, python-format
+msgid "%s one-time"
+msgstr "%s pago único"
+
+#: frontend/membership.php:105
+#, php-format, python-format
+msgid "%s / month"
+msgstr "%s / mes"
+
+#: frontend/membership.php:105
+#, php-format, python-format
+msgid "%s / year"
+msgstr "%s / año"
+
+#: frontend/membership.php:111 frontend/membership.php:332
+msgid "One-time (lifetime)"
+msgstr "Pago único (de por vida)"
+
+#: frontend/membership.php:112 frontend/membership.php:332
+#: frontend/plans-shortcode.php:26
+msgid "Monthly"
+msgstr "Mensual"
+
+#: frontend/membership.php:112 frontend/membership.php:332
+#: frontend/plans-shortcode.php:26
+msgid "Yearly"
+msgstr "Anual"
+
+#: frontend/membership.php:145 frontend/membership.php:313
+#: frontend/membership.php:385
+msgid "Plan not found."
+msgstr "Plan no encontrado."
+
+#: frontend/membership.php:150
+msgid "Could not save the subscription (database table missing?)."
+msgstr "No se pudo guardar la suscripción (¿falta la tabla de la base de datos?)."
+
+#: frontend/membership.php:158 frontend/membership.php:400
+msgid "Subscription not found."
+msgstr "Suscripción no encontrada."
+
+#: frontend/membership.php:158
+msgid "The plan of this subscription no longer exists."
+msgstr "El plan de esta suscripción ya no existe."
+
+#: frontend/membership.php:163
+#, php-format, python-format
+msgid "Company: %s"
+msgstr "Empresa: %s"
+
+#: frontend/membership.php:163
+msgid "Could not create the company group."
+msgstr "No se pudo crear el grupo de la empresa."
+
+#: frontend/membership.php:168
+msgid "Your membership is active"
+msgstr "Tu membresía está activa"
+
+#: frontend/membership.php:180
+msgid "Your membership expired"
+msgstr "Tu membresía ha caducado"
+
+#: frontend/membership.php:180
+msgid "Your membership was cancelled"
+msgstr "Tu membresía fue cancelada"
+
+#: frontend/membership.php:190
+msgid "Your membership ends soon"
+msgstr "Tu membresía termina pronto"
+
+#: frontend/membership.php:190
+#, php-format, python-format
+msgid "ends on %s"
+msgstr "termina el %s"
+
+#: frontend/membership.php:233
+#, php-format, python-format
+msgid "%d selected course"
+msgid_plural "%d selected courses"
+msgstr[0] "%d curso seleccionado"
+msgstr[1] "%d cursos seleccionados"
+
+#: frontend/membership.php:233 frontend/plans-shortcode.php:27
+msgid "All published courses"
+msgstr "Todos los cursos publicados"
+
+#: frontend/membership.php:233
+msgid "Future courses included"
+msgstr "Cursos futuros incluidos"
+
+#: frontend/membership.php:240 frontend/membership.php:332
+#: frontend/woocommerce.php:114
+msgid "Billing"
+msgstr "Facturación"
+
+#: frontend/membership.php:240
+msgid "Request this plan"
+msgstr "Solicitar este plan"
+
+#: frontend/membership.php:243
+msgid "Price on request"
+msgstr "Precio bajo petición"
+
+#: frontend/membership.php:254
+msgid "Employee seats"
+msgstr "Plazas de empleados"
+
+#: frontend/membership.php:255
+msgid "Manage employees"
+msgstr "Gestionar empleados"
+
+#: frontend/membership.php:256
+#, php-format
+msgid "Seat request pending: +%1$d seat · %2$s"
+msgid_plural "Seat request pending: +%1$d seats · %2$s"
+msgstr[0] "Solicitud de plazas pendiente: +%1$d plaza · %2$s"
+msgstr[1] "Solicitud de plazas pendiente: +%1$d plazas · %2$s"
+
+#: frontend/membership.php:257
+msgid "Need more seats?"
+msgstr "¿Necesitas más plazas?"
+
+#: frontend/membership.php:257 frontend/membership.php:332
+msgid "Note (optional)"
+msgstr "Nota (opcional)"
+
+#: frontend/membership.php:257
+msgid "e.g. new team joining"
+msgstr "p. ej. se une un equipo nuevo"
+
+#: frontend/membership.php:257
+msgid "Request seats"
+msgstr "Solicitar plazas"
+
+#: frontend/membership.php:260 frontend/membership.php:304
+#: frontend/woocommerce.php:76 frontend/woocommerce.php:139
+msgid "Started"
+msgstr "Inicio"
+
+#: frontend/membership.php:260 frontend/membership.php:299
+msgid "Lifetime"
+msgstr "De por vida"
+
+#: frontend/membership.php:260 frontend/membership.php:304
+msgid "Ends"
+msgstr "Finaliza"
+
+#: frontend/membership.php:260
+msgid "Days left"
+msgstr "Días restantes"
+
+#: frontend/membership.php:261
+msgid "Waiting for approval by the administrator."
+msgstr "A la espera de aprobación del administrador."
+
+#: frontend/membership.php:264
+msgid "Your plan, access dates and team seats."
+msgstr "Tu plan, fechas de acceso y plazas del equipo."
+
+#: frontend/membership.php:265
+msgid "You do not have a membership yet."
+msgstr "Aún no tienes una membresía."
+
+#: frontend/membership.php:266
+msgid "Available plans"
+msgstr "Planes disponibles"
+
+#: frontend/membership.php:266
+msgid "Payments are handled by the administrator — send a request and you will be notified when the plan is active."
+msgstr "Los pagos los gestiona el administrador: envía una solicitud y se te avisará cuando el plan esté activo."
+
+#: frontend/membership.php:266
+msgid "No other plans are available right now."
+msgstr "No hay otros planes disponibles ahora mismo."
+
+#: frontend/membership.php:274
+#, php-format, python-format
+msgid "%d selected"
+msgstr "%d seleccionados"
+
+#: frontend/membership.php:274 frontend/reports.php:330
+msgid "All courses"
+msgstr "Todos los cursos"
+
+#: frontend/membership.php:276
+msgid "Move this plan to trash?"
+msgstr "¿Mover este plan a la papelera?"
+
+#: frontend/membership.php:278
+msgid "Create and edit the plans shown on your pricing page."
+msgstr "Crea y edita los planes que se muestran en tu página de precios."
+
+#: frontend/membership.php:278 frontend/membership.php:326
+msgid "New plan"
+msgstr "Nuevo plan"
+
+#: frontend/membership.php:278 frontend/membership.php:301
+#: frontend/membership.php:331 frontend/membership.php:333
+#: frontend/membership.php:334
+msgid "Grant membership"
+msgstr "Conceder membresía"
+
+#: frontend/membership.php:279 frontend/membership.php:304
+#: frontend/membership.php:332
+msgid "Plan"
+msgstr "Plan"
+
+#: frontend/membership.php:279 frontend/membership.php:318
+msgid "Category"
+msgstr "Categoría"
+
+#: frontend/membership.php:279
+msgid "Pricing"
+msgstr "Precios"
+
+#: frontend/membership.php:279 frontend/membership.php:304
+msgid "Seats"
+msgstr "Plazas"
+
+#: frontend/membership.php:279 frontend/membership.php:303
+msgid "Active"
+msgstr "Activa"
+
+#: frontend/membership.php:279
+msgid "No plans yet — create the first one."
+msgstr "Aún no hay planes: crea el primero."
+
+#: frontend/membership.php:280
+#, php-format
+msgid "Show plans on any public page with the shortcode %1$s (optional: %2$s)."
+msgstr "Muestra los planes en cualquier página pública con el shortcode %1$s (opcional: %2$s)."
+
+#: frontend/membership.php:288
+#, php-format
+msgid "%1$s wants +%2$d seat"
+msgid_plural "%1$s wants +%2$d seats"
+msgstr[0] "%1$s quiere +%2$d plaza"
+msgstr[1] "%1$s quiere +%2$d plazas"
+
+#: frontend/membership.php:288
+#, php-format
+msgid "now %1$d / %2$d used"
+msgstr "ahora %1$d / %2$d en uso"
+
+#: frontend/membership.php:289
+msgid "Reject"
+msgstr "Rechazar"
+
+#: frontend/membership.php:289
+msgid "Reject this request?"
+msgstr "¿Rechazar esta solicitud?"
+
+#: frontend/membership.php:296
+msgid "Activate"
+msgstr "Activar"
+
+#: frontend/membership.php:296
+msgid "Reactivate"
+msgstr "Reactivar"
+
+#: frontend/membership.php:297
+msgid "Extend (days)"
+msgstr "Ampliar (días)"
+
+#: frontend/membership.php:297
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: frontend/membership.php:297
+msgid "Cancel this membership and remove the access it gave?"
+msgstr "¿Cancelar esta membresía y quitar el acceso que otorgaba?"
+
+#: frontend/membership.php:298
+msgid "Delete record"
+msgstr "Eliminar registro"
+
+#: frontend/membership.php:298
+msgid "Delete this record? Access it gave will be removed."
+msgstr "¿Eliminar este registro? Se quitará el acceso que otorgaba."
+
+#: frontend/membership.php:299
+msgid "(deleted plan)"
+msgstr "(plan eliminado)"
+
+#: frontend/membership.php:301 frontend/sections.php:26
+#: frontend/sections.php:28 frontend/sections.php:36 frontend/sections.php:41
+msgid "Subscriptions"
+msgstr "Suscripciones"
+
+#: frontend/membership.php:301
+msgid "Who has which plan, seat usage and requests."
+msgstr "Quién tiene qué plan, uso de plazas y solicitudes."
+
+#: frontend/membership.php:302
+msgid "Seat requests"
+msgstr "Solicitudes de plazas"
+
+#: frontend/membership.php:302
+msgid "waiting for you"
+msgstr "esperando tu respuesta"
+
+#: frontend/membership.php:303
+msgid "Expired"
+msgstr "Caducada"
+
+#: frontend/membership.php:303
+msgid "Cancelled"
+msgstr "Cancelada"
+
+#: frontend/membership.php:304
+msgid "Search member or plan..."
+msgstr "Buscar miembro o plan..."
+
+#: frontend/membership.php:304
+msgid "Member"
+msgstr "Miembro"
+
+#: frontend/membership.php:304
+msgid "No subscriptions yet. Use \"Grant membership\" or wait for member requests."
+msgstr "Aún no hay suscripciones. Usa «Conceder membresía» o espera solicitudes de miembros."
+
+#: frontend/membership.php:317
+msgid "Plan name"
+msgstr "Nombre del plan"
+
+#: frontend/membership.php:317
+msgid "Short description (shown on the plan card)"
+msgstr "Descripción breve (se muestra en la tarjeta del plan)"
+
+#: frontend/membership.php:319
+msgid "Single Course plans are one-time payments; Individual and Company plans are Monthly / Yearly."
+msgstr "Los planes de curso individual son pagos únicos; los planes individuales y de empresa son mensuales / anuales."
+
+#: frontend/membership.php:320
+msgid "Monthly price"
+msgstr "Precio mensual"
+
+#: frontend/membership.php:320
+msgid "Yearly price"
+msgstr "Precio anual"
+
+#: frontend/membership.php:320
+msgid "One-time price (Single Course)"
+msgstr "Precio único (curso individual)"
+
+#: frontend/membership.php:321 frontend/reports.php:265
+#: frontend/reports.php:332 frontend/student.php:13
+msgid "Course access"
+msgstr "Acceso a cursos"
+
+#: frontend/membership.php:321
+msgid "All published courses (future ones included)"
+msgstr "Todos los cursos publicados (incluidos los futuros)"
+
+#: frontend/membership.php:321
+msgid "Access duration in days (0 = by billing: 30 / 365 / lifetime)"
+msgstr "Duración del acceso en días (0 = según facturación: 30 / 365 / de por vida)"
+
+#: frontend/membership.php:322
+msgid "Selected courses (used when access = Selected)"
+msgstr "Cursos seleccionados (se usan cuando el acceso = Seleccionados)"
+
+#: frontend/membership.php:322 frontend/sections.php:157
+msgid "No courses yet."
+msgstr "Aún no hay cursos."
+
+#: frontend/membership.php:323
+msgid "Company plans: included employee seats"
+msgstr "Planes de empresa: plazas de empleados incluidas"
+
+#: frontend/membership.php:323
+msgid "Company plans: price per extra seat"
+msgstr "Planes de empresa: precio por plaza extra"
+
+#: frontend/membership.php:324
+msgid "Button label"
+msgstr "Texto del botón"
+
+#: frontend/membership.php:324
+msgid "Button link (optional)"
+msgstr "Enlace del botón (opcional)"
+
+#: frontend/membership.php:325
+msgid "Full description (optional)"
+msgstr "Descripción completa (opcional)"
+
+#: frontend/membership.php:325
+msgid "Save plan"
+msgstr "Guardar plan"
+
+#: frontend/membership.php:325
+msgid "Create plan"
+msgstr "Crear plan"
+
+#: frontend/membership.php:331
+msgid "Create and publish a plan first."
+msgstr "Crea y publica primero un plan."
+
+#: frontend/membership.php:332
+msgid "The person must already have an account (Learners → New learner)."
+msgstr "La persona ya debe tener una cuenta (Estudiantes → Nuevo estudiante)."
+
+#: frontend/membership.php:332
+msgid "Member email"
+msgstr "Correo del miembro"
+
+#: frontend/membership.php:332
+msgid "Seats (company plans, blank = plan default)"
+msgstr "Plazas (planes de empresa, vacío = valor del plan)"
+
+#: frontend/membership.php:332
+msgid "Access days (blank = automatic)"
+msgstr "Días de acceso (vacío = automático)"
+
+#: frontend/membership.php:333
+msgid "Activate now (give access immediately)"
+msgstr "Activar ahora (dar acceso de inmediato)"
+
+#: frontend/membership.php:347
+msgid "Plan name is required."
+msgstr "El nombre del plan es obligatorio."
+
+#: frontend/membership.php:361
+msgid "Plan saved"
+msgstr "Plan guardado"
+
+#: frontend/membership.php:361
+msgid "Plan created"
+msgstr "Plan creado"
+
+#: frontend/membership.php:363
+msgid "Plan moved to trash"
+msgstr "Plan movido a la papelera"
+
+#: frontend/membership.php:367
+msgid "No account with this email. Create it first (Learners → New learner)."
+msgstr "No hay ninguna cuenta con este correo. Créala primero (Estudiantes → Nuevo estudiante)."
+
+#: frontend/membership.php:368
+msgid "Please choose a published plan."
+msgstr "Elige un plan publicado."
+
+#: frontend/membership.php:370 frontend/membership.php:372
+msgid "Membership activated"
+msgstr "Membresía activada"
+
+#: frontend/membership.php:370
+msgid "Membership saved as pending"
+msgstr "Membresía guardada como pendiente"
+
+#: frontend/membership.php:373
+msgid "Membership cancelled"
+msgstr "Membresía cancelada"
+
+#: frontend/membership.php:375
+msgid "Record deleted"
+msgstr "Registro eliminado"
+
+#: frontend/membership.php:380
+msgid "Your membership was extended"
+msgstr "Tu membresía fue ampliada"
+
+#: frontend/membership.php:380
+#, php-format, python-format
+msgid "+%d day"
+msgid_plural "+%d days"
+msgstr[0] "+%d día"
+msgstr[1] "+%d días"
+
+#: frontend/membership.php:380
+#, php-format, python-format
+msgid "Extended by %d day"
+msgid_plural "Extended by %d days"
+msgstr[0] "Ampliada en %d día"
+msgstr[1] "Ampliada en %d días"
+
+#: frontend/membership.php:386
+msgid "You already have this plan or a pending request for it."
+msgstr "Ya tienes este plan o una solicitud pendiente para él."
+
+#: frontend/membership.php:388
+msgid "Requested from the dashboard"
+msgstr "Solicitado desde el panel"
+
+#: frontend/membership.php:389
+#, php-format, python-format
+msgid "%s requested a plan"
+msgstr "%s solicitó un plan"
+
+#: frontend/membership.php:389
+msgid "Request sent — you will be notified when it is active"
+msgstr "Solicitud enviada: se te avisará cuando esté activo"
+
+#: frontend/membership.php:395
+msgid "You already have a pending seat request."
+msgstr "Ya tienes una solicitud de plazas pendiente."
+
+#: frontend/membership.php:397
+#, php-format
+msgid "%1$s requests +%2$d seat"
+msgid_plural "%1$s requests +%2$d seats"
+msgstr[0] "%1$s solicita +%2$d plaza"
+msgstr[1] "%1$s solicita +%2$d plazas"
+
+#: frontend/membership.php:397
+msgid "Company plan seat request"
+msgstr "Solicitud de plazas del plan de empresa"
+
+#: frontend/membership.php:397
+msgid "Seat request sent"
+msgstr "Solicitud de plazas enviada"
+
+#: frontend/membership.php:400 frontend/membership.php:405
+msgid "Request not found."
+msgstr "Solicitud no encontrada."
+
+#: frontend/membership.php:402
+msgid "Seat request approved"
+msgstr "Solicitud de plazas aprobada"
+
+#: frontend/membership.php:402
+#, php-format, python-format
+msgid "+%d seat added to your company plan"
+msgid_plural "+%d seats added to your company plan"
+msgstr[0] "+%d plaza añadida a tu plan de empresa"
+msgstr[1] "+%d plazas añadidas a tu plan de empresa"
+
+#: frontend/membership.php:402
+#, php-format, python-format
+msgid "Approved: +%d seat"
+msgid_plural "Approved: +%d seats"
+msgstr[0] "Aprobado: +%d plaza"
+msgstr[1] "Aprobado: +%d plazas"
+
+#: frontend/membership.php:406
+msgid "Seat request was not approved"
+msgstr "La solicitud de plazas no fue aprobada"
+
+#: frontend/membership.php:406
+msgid "Please contact the administrator."
+msgstr "Ponte en contacto con el administrador."
+
+#: frontend/membership.php:406
+msgid "Request rejected"
+msgstr "Solicitud rechazada"
+
+#: frontend/modals.php:13 frontend/shortcode.php:18
+msgid "Error"
+msgstr "Error"
+
+#: frontend/modals.php:29 frontend/modals.php:33
+msgid "Manage learner"
+msgstr "Gestionar estudiante"
+
+#: frontend/modals.php:30
+msgid "Edit user"
+msgstr "Editar usuario"
+
+#: frontend/modals.php:32
+msgid "Delete user"
+msgstr "Eliminar usuario"
+
+#: frontend/modals.php:32
+msgid "Permanently delete this user account? This cannot be undone."
+msgstr "¿Eliminar permanentemente esta cuenta de usuario? Esta acción no se puede deshacer."
+
+#: frontend/modals.php:36
+msgid "Enroll"
+msgstr "Matricular"
+
+#: frontend/modals.php:39 frontend/modals.php:111
+msgid "Add to group"
+msgstr "Añadir al grupo"
+
+#: frontend/modals.php:39
+msgid "Remove from group"
+msgstr "Quitar del grupo"
+
+#: frontend/modals.php:51 frontend/modals.php:108 frontend/sections.php:198
+msgid "First name"
+msgstr "Nombre"
+
+#: frontend/modals.php:52 frontend/modals.php:108 frontend/sections.php:198
+msgid "Last name"
+msgstr "Apellidos"
+
+#: frontend/modals.php:53 frontend/sections.php:198
+msgid "Display name"
+msgstr "Nombre para mostrar"
+
+#: frontend/modals.php:55
+msgid "New password (leave blank to keep current)"
+msgstr "Nueva contraseña (déjala vacía para mantener la actual)"
+
+#: frontend/modals.php:57
+#, php-format, python-format
+msgid "Edit user — %s"
+msgstr "Editar usuario — %s"
+
+#: frontend/modals.php:66
+msgid "Group name"
+msgstr "Nombre del grupo"
+
+#: frontend/modals.php:67
+msgid "Create group"
+msgstr "Crear grupo"
+
+#: frontend/modals.php:67 frontend/sections.php:213
+msgid "Move group to trash?"
+msgstr "¿Mover el grupo a la papelera?"
+
+#: frontend/modals.php:68 frontend/sections.php:96 frontend/sections.php:215
+msgid "New group"
+msgstr "Nuevo grupo"
+
+#: frontend/modals.php:73
+msgid "Remove learner from group?"
+msgstr "¿Quitar al estudiante del grupo?"
+
+#: frontend/modals.php:75
+msgid "Company seats"
+msgstr "Plazas de la empresa"
+
+#: frontend/modals.php:75
+msgid "employee seats used"
+msgstr "plazas de empleados usadas"
+
+#: frontend/modals.php:75
+msgid "limit reached"
+msgstr "límite alcanzado"
+
+#: frontend/modals.php:75
+msgid "Group leaders do not use a seat. Need more? Request seats on the Membership page."
+msgstr "Los líderes de grupo no ocupan plaza. ¿Necesitas más? Solicita plazas en la página Membresía."
+
+#: frontend/modals.php:77 frontend/modals.php:85 frontend/sections.php:211
+msgid "Members"
+msgstr "Miembros"
+
+#: frontend/modals.php:77 frontend/modals.php:78 frontend/renderers.php:45
+#: frontend/reports.php:243 frontend/reports.php:259 frontend/sections.php:127
+#: frontend/sections.php:143
+msgid "Avg progress"
+msgstr "Progreso medio"
+
+#: frontend/modals.php:78 frontend/renderers.php:68 frontend/reports.php:243
+#: frontend/reports.php:354
+msgid "Last active"
+msgstr "Última actividad"
+
+#: frontend/modals.php:78 frontend/modals.php:80
+msgid "No members yet."
+msgstr "Aún no hay miembros."
+
+#: frontend/modals.php:79
+msgid "Add by email (comma / new line)"
+msgstr "Añadir por correo (separados por coma / nueva línea)"
+
+#: frontend/modals.php:79
+msgid "a@x.com, b@y.com"
+msgstr "a@x.com, b@y.com"
+
+#: frontend/modals.php:79
+msgid "Add learners"
+msgstr "Añadir estudiantes"
+
+#: frontend/modals.php:79
+msgid "Create new learner"
+msgstr "Crear nuevo estudiante"
+
+#: frontend/modals.php:80
+#, php-format, python-format
+msgid "Members (%d)"
+msgstr "Miembros (%d)"
+
+#: frontend/modals.php:84
+#, php-format, python-format
+msgid "Assigned courses (%d)"
+msgstr "Cursos asignados (%d)"
+
+#: frontend/modals.php:84
+msgid "No course assigned."
+msgstr "Ningún curso asignado."
+
+#: frontend/modals.php:84
+msgid "Assign course"
+msgstr "Asignar curso"
+
+#: frontend/modals.php:85
+msgid "Overview"
+msgstr "Resumen"
+
+#: frontend/modals.php:88
+msgid "Leaders"
+msgstr "Líderes"
+
+#: frontend/modals.php:88
+#, php-format, python-format
+msgid "Group leaders (%d)"
+msgstr "Líderes de grupo (%d)"
+
+#: frontend/modals.php:88
+msgid "No leader assigned."
+msgstr "Ningún líder asignado."
+
+#: frontend/modals.php:89
+msgid "Settings"
+msgstr "Ajustes"
+
+#: frontend/modals.php:101
+#, php-format, python-format
+msgid "Groups — %s"
+msgstr "Grupos — %s"
+
+#: frontend/modals.php:101
+msgid "No groups yet."
+msgstr "Aún no hay grupos."
+
+#: frontend/modals.php:108
+msgid "Username (optional)"
+msgstr "Nombre de usuario (opcional)"
+
+#: frontend/modals.php:108
+msgid "Password (blank = auto)"
+msgstr "Contraseña (vacío = automática)"
+
+#: frontend/modals.php:109 frontend/renderers.php:68
+msgid "Role"
+msgstr "Rol"
+
+#: frontend/modals.php:110
+msgid "— No group —"
+msgstr "— Sin grupo —"
+
+#: frontend/modals.php:112
+msgid "Enroll in course"
+msgstr "Matricular en un curso"
+
+#: frontend/modals.php:113
+msgid "Send welcome email"
+msgstr "Enviar correo de bienvenida"
+
+#: frontend/modals.php:113
+msgid "Create account"
+msgstr "Crear cuenta"
+
+#: frontend/modals.php:114
+msgid "New account"
+msgstr "Nueva cuenta"
+
+#: frontend/notifications.php:82
+msgid "Mark as read"
+msgstr "Marcar como leída"
+
+#: frontend/notifications.php:84
+#, php-format, python-format
+msgid "%s ago"
+msgstr "hace %s"
+
+#: frontend/notifications.php:92 frontend/notifications.php:93
+#: frontend/notifications.php:188 frontend/sections.php:30
+#: frontend/sections.php:37 frontend/sections.php:40
+msgid "Notifications"
+msgstr "Notificaciones"
+
+#: frontend/notifications.php:93
+msgid "Mark all read"
+msgstr "Marcar todo como leído"
+
+#: frontend/notifications.php:93 frontend/sections.php:148
+msgid "View all"
+msgstr "Ver todo"
+
+#: frontend/notifications.php:108
+msgid "You were enrolled in a course"
+msgstr "Te matricularon en un curso"
+
+#: frontend/notifications.php:114
+msgid "Course completed 🎉"
+msgstr "Curso completado 🎉"
+
+#: frontend/notifications.php:115
+#, php-format, python-format
+msgid "%s completed a course"
+msgstr "%s completó un curso"
+
+#: frontend/notifications.php:121
+#, php-format, python-format
+msgid "Quiz passed (%d%%)"
+msgstr "Cuestionario aprobado (%d%%)"
+
+#: frontend/notifications.php:121
+#, php-format, python-format
+msgid "Quiz not passed (%d%%)"
+msgstr "Cuestionario no aprobado (%d%%)"
+
+#: frontend/notifications.php:126
+#, php-format, python-format
+msgid "New assignment from %s"
+msgstr "Nueva tarea de %s"
+
+#: frontend/notifications.php:130
+msgid "Your assignment was approved"
+msgstr "Tu tarea fue aprobada"
+
+#: frontend/notifications.php:135
+#, php-format, python-format
+msgid "New essay from %s"
+msgstr "Nuevo ensayo de %s"
+
+#: frontend/notifications.php:138
+msgid "You were added to a group"
+msgstr "Te añadieron a un grupo"
+
+#: frontend/notifications.php:139
+msgid "You are now a leader of a group"
+msgstr "Ahora eres líder de un grupo"
+
+#: frontend/notifications.php:146
+msgid "No notifications yet."
+msgstr "Aún no hay notificaciones."
+
+#: frontend/notifications.php:155
+msgid "All marked as read"
+msgstr "Todo marcado como leído"
+
+#: frontend/notifications.php:174
+msgid "Please choose who should receive it."
+msgstr "Elige quién debe recibirla."
+
+#: frontend/notifications.php:176
+msgid "No recipients found."
+msgstr "No se encontraron destinatarios."
+
+#: frontend/notifications.php:178
+#, php-format, python-format
+msgid "%d notification sent"
+msgid_plural "%d notifications sent"
+msgstr[0] "%d notificación enviada"
+msgstr[1] "%d notificaciones enviadas"
+
+#: frontend/notifications.php:188
+msgid "Your latest updates."
+msgstr "Tus últimas novedades."
+
+#: frontend/notifications.php:188
+msgid "Mark all as read"
+msgstr "Marcar todo como leído"
+
+#: frontend/notifications.php:189
+msgid "Unread"
+msgstr "No leídas"
+
+#: frontend/notifications.php:189
+msgid "Read"
+msgstr "Leídas"
+
+#: frontend/notifications.php:190
+msgid "You are all caught up."
+msgstr "Estás al día."
+
+#: frontend/notifications.php:192
+msgid "All users"
+msgstr "Todos los usuarios"
+
+#: frontend/notifications.php:192
+msgid "All group leaders"
+msgstr "Todos los líderes de grupo"
+
+#: frontend/notifications.php:192
+msgid "All learners"
+msgstr "Todos los estudiantes"
+
+#: frontend/notifications.php:193
+#, php-format, python-format
+msgid "Group: %s"
+msgstr "Grupo: %s"
+
+#: frontend/notifications.php:194
+msgid "Send a notification"
+msgstr "Enviar una notificación"
+
+#: frontend/notifications.php:194
+msgid "Send to"
+msgstr "Enviar a"
+
+#: frontend/notifications.php:195
+msgid "Message (optional)"
+msgstr "Mensaje (opcional)"
+
+#: frontend/notifications.php:195
+msgid "Link (optional)"
+msgstr "Enlace (opcional)"
+
+#: frontend/notifications.php:196
+msgid "Send"
+msgstr "Enviar"
+
+#: frontend/plans-shortcode.php:10
+msgid "No membership plans are currently available."
+msgstr "Actualmente no hay planes de membresía disponibles."
+
+#: frontend/plans-shortcode.php:26
+msgid "One-time"
+msgstr "Pago único"
+
+#: frontend/plans-shortcode.php:27
+msgid "Selected courses"
+msgstr "Cursos seleccionados"
+
+#: frontend/plans-shortcode.php:27
+#, php-format, python-format
+msgid "%s employee seat included"
+msgid_plural "%s employee seats included"
+msgstr[0] "%s plaza de empleado incluida"
+msgstr[1] "%s plazas de empleados incluidas"
+
+#: frontend/plans-shortcode.php:27
+#, php-format
+msgid "%1$s %2$s per additional seat"
+msgstr "%1$s %2$s por plaza adicional"
+
+#: frontend/plans-shortcode.php:27
+msgid "Future published courses included"
+msgstr "Cursos publicados futuros incluidos"
+
+#: frontend/plans-shortcode.php:28
+msgid "Purchase setup pending"
+msgstr "Configuración de compra pendiente"
+
+#: frontend/quiz-detail.php:101
+msgid "Single choice"
+msgstr "Opción única"
+
+#: frontend/quiz-detail.php:101
+msgid "Multiple choice"
+msgstr "Opción múltiple"
+
+#: frontend/quiz-detail.php:101
+msgid "Free choice"
+msgstr "Respuesta libre"
+
+#: frontend/quiz-detail.php:101
+msgid "Sorting"
+msgstr "Ordenación"
+
+#: frontend/quiz-detail.php:101
+msgid "Matrix sorting"
+msgstr "Ordenación en matriz"
+
+#: frontend/quiz-detail.php:101
+msgid "Fill in the blank"
+msgstr "Rellenar huecos"
+
+#: frontend/quiz-detail.php:101
+msgid "Assessment"
+msgstr "Evaluación"
+
+#: frontend/quiz-detail.php:101
+msgid "Essay / open answer"
+msgstr "Ensayo / respuesta abierta"
+
+#: frontend/quiz-detail.php:111
+msgid "Your answer"
+msgstr "Tu respuesta"
+
+#: frontend/quiz-detail.php:112
+msgid "Correct answer"
+msgstr "Respuesta correcta"
+
+#: frontend/quiz-detail.php:118
+msgid "Learner response"
+msgstr "Respuesta del estudiante"
+
+#: frontend/quiz-detail.php:121
+msgid "Essay response"
+msgstr "Respuesta del ensayo"
+
+#: frontend/quiz-detail.php:124 frontend/quiz-detail.php:162
+msgid "Correct"
+msgstr "Correcta"
+
+#: frontend/quiz-detail.php:124 frontend/quiz-detail.php:162
+msgid "Incorrect"
+msgstr "Incorrecta"
+
+#: frontend/quiz-detail.php:124 frontend/quiz-detail.php:162
+msgid "Not graded"
+msgstr "Sin calificar"
+
+#: frontend/quiz-detail.php:126
+#, php-format, python-format
+msgid "Points: %s"
+msgstr "Puntos: %s"
+
+#: frontend/quiz-detail.php:127
+msgid "Hint used"
+msgstr "Pista usada"
+
+#: frontend/quiz-detail.php:128
+#, php-format, python-format
+msgid "Time: %s"
+msgstr "Tiempo: %s"
+
+#: frontend/quiz-detail.php:129
+#, php-format, python-format
+msgid "Q%d"
+msgstr "P%d"
+
+#: frontend/quiz-detail.php:137
+msgid "Quiz attempt not found."
+msgstr "Intento de cuestionario no encontrado."
+
+#: frontend/quiz-detail.php:140
+msgid "Back to learner"
+msgstr "Volver al estudiante"
+
+#: frontend/quiz-detail.php:141
+msgid "Learner:"
+msgstr "Estudiante:"
+
+#: frontend/quiz-detail.php:141
+msgid "Course:"
+msgstr "Curso:"
+
+#: frontend/quiz-detail.php:141
+msgid "Started:"
+msgstr "Inicio:"
+
+#: frontend/quiz-detail.php:141 frontend/reports.php:161
+#: frontend/sections.php:104
+msgid "Completed:"
+msgstr "Completado:"
+
+#: frontend/quiz-detail.php:143
+msgid "Percentage"
+msgstr "Porcentaje"
+
+#: frontend/quiz-detail.php:145 frontend/student.php:52
+msgid "Time spent"
+msgstr "Tiempo dedicado"
+
+#: frontend/quiz-detail.php:145
+msgid "Attempt date"
+msgstr "Fecha del intento"
+
+#: frontend/quiz-detail.php:147
+msgid "Question details"
+msgstr "Detalles de las preguntas"
+
+#: frontend/quiz-detail.php:149 frontend/quiz-detail.php:163
+msgid "Quiz result"
+msgstr "Resultado del cuestionario"
+
+#: frontend/quiz-detail.php:149
+msgid "Question-level details were not recorded for this attempt. Turn on \"Statistics\" in the quiz settings to record every answer for future attempts."
+msgstr "No se registraron los detalles por pregunta de este intento. Activa «Estadísticas» en los ajustes del cuestionario para registrar cada respuesta en futuros intentos."
+
+#: frontend/renderers.php:19 frontend/student.php:48
+#, php-format
+msgid "%1$d / %2$d steps"
+msgstr "%1$d / %2$d pasos"
+
+#: frontend/renderers.php:22
+msgid "Are you sure you want to reset progress for this course?"
+msgstr "¿Seguro que quieres reiniciar el progreso de este curso?"
+
+#: frontend/renderers.php:22 frontend/reports.php:333
+msgid "Reset"
+msgstr "Reiniciar"
+
+#: frontend/renderers.php:44
+#, php-format, python-format
+msgid "Welcome back, %s"
+msgstr "Te damos la bienvenida de nuevo, %s"
+
+#: frontend/renderers.php:44
+#, php-format
+msgid "%1$s · Last active: %2$s"
+msgstr "%1$s · Última actividad: %2$s"
+
+#: frontend/renderers.php:45 frontend/sections.php:143
+msgid "Enrolled courses"
+msgstr "Cursos matriculados"
+
+#: frontend/renderers.php:45 frontend/sections.php:143 frontend/student.php:52
+msgid "Quizzes passed"
+msgstr "Cuestionarios aprobados"
+
+#: frontend/renderers.php:49 frontend/reports.php:310
+msgid "Quiz results"
+msgstr "Resultados de cuestionarios"
+
+#: frontend/renderers.php:58
+msgid "No learners in your groups yet."
+msgstr "Aún no hay estudiantes en tus grupos."
+
+#: frontend/renderers.php:64
+msgid "View / Manage"
+msgstr "Ver / Gestionar"
+
+#: frontend/renderers.php:68
+#, php-format, python-format
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d usuario"
+msgstr[1] "%d usuarios"
+
+#: frontend/reports.php:161 frontend/sections.php:104
+msgid "In progress:"
+msgstr "En curso:"
+
+#: frontend/reports.php:161
+msgid "Not started:"
+msgstr "Sin empezar:"
+
+#: frontend/reports.php:173 frontend/reports.php:207
+msgid "Enrolments"
+msgstr "Matrículas"
+
+#: frontend/reports.php:173 frontend/sections.php:99 frontend/student.php:13
+msgid "Completions"
+msgstr "Finalizaciones"
+
+#: frontend/reports.php:173 frontend/student.php:13
+msgid "Lessons done"
+msgstr "Lecciones completadas"
+
+#: frontend/reports.php:177 frontend/reports.php:184
+msgid "Most completed courses"
+msgstr "Cursos más completados"
+
+#: frontend/reports.php:177 frontend/reports.php:184
+msgid "Least completed courses"
+msgstr "Cursos menos completados"
+
+#: frontend/reports.php:177 frontend/reports.php:184
+msgid "Most enrolled courses"
+msgstr "Cursos con más matrículas"
+
+#: frontend/reports.php:178
+#, php-format
+msgid "%1$s of %2$s completed"
+msgstr "%1$s de %2$s completados"
+
+#: frontend/reports.php:179 frontend/sections.php:103 frontend/sections.php:133
+msgid "No data yet."
+msgstr "Aún no hay datos."
+
+#: frontend/reports.php:181
+msgid "TOTAL COURSES"
+msgstr "TOTAL DE CURSOS"
+
+#: frontend/reports.php:181 frontend/reports.php:182
+msgid "View report"
+msgstr "Ver informe"
+
+#: frontend/reports.php:182
+msgid "TOTAL USERS"
+msgstr "TOTAL DE USUARIOS"
+
+#: frontend/reports.php:183
+msgid "Recent activities"
+msgstr "Actividades recientes"
+
+#: frontend/reports.php:183 frontend/student.php:23
+msgid "last 30 days"
+msgstr "últimos 30 días"
+
+#: frontend/reports.php:185
+msgid "Pending assignments"
+msgstr "Tareas pendientes"
+
+#: frontend/reports.php:186
+msgid "Essays to grade"
+msgstr "Ensayos por calificar"
+
+#: frontend/reports.php:187
+msgid "Course completions"
+msgstr "Cursos completados"
+
+#: frontend/reports.php:188
+msgid "Enrolled / lessons done (30d)"
+msgstr "Matrículas / lecciones completadas (30 d)"
+
+#: frontend/reports.php:200 frontend/reports.php:300
+msgid "No courses found for these filters."
+msgstr "No se encontraron cursos con estos filtros."
+
+#: frontend/reports.php:207 frontend/sections.php:99
+msgid "Completion rate"
+msgstr "Tasa de finalización"
+
+#: frontend/reports.php:208
+msgid "Search courses..."
+msgstr "Buscar cursos..."
+
+#: frontend/reports.php:209
+msgid "Avg quiz score"
+msgstr "Puntuación media de cuestionarios"
+
+#: frontend/reports.php:209 frontend/reports.php:351
+msgid "Avg time to complete"
+msgstr "Tiempo medio para completar"
+
+#: frontend/reports.php:209 frontend/reports.php:351
+msgid "Avg time spent"
+msgstr "Tiempo medio dedicado"
+
+#: frontend/reports.php:209 frontend/reports.php:351
+msgid "% Complete"
+msgstr "% completado"
+
+#: frontend/reports.php:210
+msgid "Click a course name to see its learners. The date range filters learner activity."
+msgstr "Haz clic en el nombre de un curso para ver sus estudiantes. El rango de fechas filtra la actividad de los estudiantes."
+
+#: frontend/reports.php:236
+msgid "No learners found for these filters."
+msgstr "No se encontraron estudiantes con estos filtros."
+
+#: frontend/reports.php:242
+msgid "Filter this page..."
+msgstr "Filtrar esta página..."
+
+#: frontend/reports.php:243
+msgid "Avg quiz"
+msgstr "Cuestionario medio"
+
+#: frontend/reports.php:244 frontend/sections.php:129
+#, php-format, python-format
+msgid "%d learner"
+msgid_plural "%d learners"
+msgstr[0] "%d estudiante"
+msgstr[1] "%d estudiantes"
+
+#: frontend/reports.php:250 frontend/sections.php:216
+msgid "No groups found."
+msgstr "No se encontraron grupos."
+
+#: frontend/reports.php:255 frontend/sections.php:182 frontend/sections.php:210
+#, php-format, python-format
+msgid "Leader: %s"
+msgstr "Líder: %s"
+
+#: frontend/reports.php:255
+msgid "CSV"
+msgstr "CSV"
+
+#: frontend/reports.php:255
+msgid "Excel"
+msgstr "Excel"
+
+#: frontend/reports.php:258
+msgid "Search groups..."
+msgstr "Buscar grupos..."
+
+#: frontend/reports.php:259
+msgid "Last activity"
+msgstr "Última actividad"
+
+#: frontend/reports.php:259
+msgid "Not started / in progress / completed count learner-course pairs inside the group."
+msgstr "Sin empezar / en curso / completado cuentan pares estudiante-curso dentro del grupo."
+
+#: frontend/reports.php:266
+msgid "Course completed"
+msgstr "Curso completado"
+
+#: frontend/reports.php:266
+msgid "Course started"
+msgstr "Curso iniciado"
+
+#: frontend/reports.php:267
+msgid "Lesson completed"
+msgstr "Lección completada"
+
+#: frontend/reports.php:267
+msgid "Lesson started"
+msgstr "Lección iniciada"
+
+#: frontend/reports.php:268
+msgid "Topic completed"
+msgstr "Tema completado"
+
+#: frontend/reports.php:268
+msgid "Topic started"
+msgstr "Tema iniciado"
+
+#: frontend/reports.php:269
+msgid "Quiz passed"
+msgstr "Cuestionario aprobado"
+
+#: frontend/reports.php:269
+msgid "Quiz attempt"
+msgstr "Intento de cuestionario"
+
+#: frontend/reports.php:290
+msgid "No activity found for these filters."
+msgstr "No se encontró actividad con estos filtros."
+
+#: frontend/reports.php:295
+#, php-format, python-format
+msgid "%d event"
+msgid_plural "%d events"
+msgstr[0] "%d evento"
+msgstr[1] "%d eventos"
+
+#: frontend/reports.php:295 frontend/reports.php:329 frontend/reports.php:361
+#: frontend/sections.php:19 frontend/student.php:23 frontend/student.php:57
+msgid "Activity"
+msgstr "Actividad"
+
+#: frontend/reports.php:295 frontend/reports.php:361 frontend/student.php:57
+#: frontend/woocommerce.php:103
+msgid "Item"
+msgstr "Elemento"
+
+#: frontend/reports.php:295 frontend/reports.php:361 frontend/student.php:57
+msgid "When"
+msgstr "Cuándo"
+
+#: frontend/reports.php:302
+#, php-format
+msgid "Completed %1$s · In progress %2$s · Not started %3$s"
+msgstr "Completados %1$s · En curso %2$s · Sin empezar %3$s"
+
+#: frontend/reports.php:303
+msgid "Overall status"
+msgstr "Estado general"
+
+#: frontend/reports.php:303
+msgid "Learner-course enrolments"
+msgstr "Matrículas estudiante-curso"
+
+#: frontend/reports.php:303
+msgid "Status by course"
+msgstr "Estado por curso"
+
+#: frontend/reports.php:303
+msgid "completed · in progress · not started"
+msgstr "completado · en curso · sin empezar"
+
+#: frontend/reports.php:308 frontend/reports.php:310
+msgid "Download CSV"
+msgstr "Descargar CSV"
+
+#: frontend/reports.php:308 frontend/reports.php:310
+msgid "Download Excel"
+msgstr "Descargar Excel"
+
+#: frontend/reports.php:309 frontend/reports.php:329
+msgid "Course report"
+msgstr "Informe de cursos"
+
+#: frontend/reports.php:309
+msgid "Enrolled, not started, in progress, completed, scores and times per course."
+msgstr "Matriculados, sin empezar, en curso, completados, puntuaciones y tiempos por curso."
+
+#: frontend/reports.php:309 frontend/reports.php:329
+msgid "User report"
+msgstr "Informe de usuarios"
+
+#: frontend/reports.php:309
+msgid "One row per learner with progress and last activity."
+msgstr "Una fila por estudiante con su progreso y última actividad."
+
+#: frontend/reports.php:309 frontend/reports.php:329
+msgid "Group report"
+msgstr "Informe de grupos"
+
+#: frontend/reports.php:309
+msgid "Progress summary for each group."
+msgstr "Resumen del progreso de cada grupo."
+
+#: frontend/reports.php:309
+msgid "Activity log"
+msgstr "Registro de actividad"
+
+#: frontend/reports.php:309
+msgid "Course access, lesson / topic completion and quiz activity."
+msgstr "Acceso a cursos, finalización de lecciones / temas y actividad de cuestionarios."
+
+#: frontend/reports.php:310
+msgid "All quiz attempts (leaders: only their learners)."
+msgstr "Todos los intentos de cuestionarios (líderes: solo sus estudiantes)."
+
+#: frontend/reports.php:310
+msgid "All exports use the filters above (course, group, student, dates)."
+msgstr "Todas las exportaciones usan los filtros de arriba (curso, grupo, estudiante, fechas)."
+
+#: frontend/reports.php:329
+msgid "Progress charts"
+msgstr "Gráficos de progreso"
+
+#: frontend/reports.php:329 frontend/sections.php:19
+msgid "Export"
+msgstr "Exportar"
+
+#: frontend/reports.php:331
+msgid "All groups"
+msgstr "Todos los grupos"
+
+#: frontend/reports.php:332
+msgid "All activity"
+msgstr "Toda la actividad"
+
+#: frontend/reports.php:333
+msgid "Student"
+msgstr "Estudiante"
+
+#: frontend/reports.php:333
+msgid "Name or email"
+msgstr "Nombre o correo"
+
+#: frontend/reports.php:333
+msgid "From"
+msgstr "Desde"
+
+#: frontend/reports.php:333
+msgid "To"
+msgstr "Hasta"
+
+#: frontend/reports.php:333
+msgid "Activity type"
+msgstr "Tipo de actividad"
+
+#: frontend/reports.php:333
+msgid "Apply filters"
+msgstr "Aplicar filtros"
+
+#: frontend/reports.php:335 frontend/sections.php:19
+msgid "Reports"
+msgstr "Informes"
+
+#: frontend/reports.php:335
+msgid "Course, learner, group and activity reporting — filter, chart and export."
+msgstr "Informes de cursos, estudiantes, grupos y actividad: filtra, grafica y exporta."
+
+#: frontend/reports.php:351
+msgid "Avg quiz score %"
+msgstr "Puntuación media de cuestionarios %"
+
+#: frontend/reports.php:354 frontend/reports.php:358
+msgid "Avg progress %"
+msgstr "Progreso medio %"
+
+#: frontend/reports.php:354
+msgid "Avg quiz %"
+msgstr "Cuestionario medio %"
+
+#: frontend/reports.php:364
+msgid "Unknown export."
+msgstr "Exportación desconocida."
+
+#: frontend/seats.php:176
+#, php-format
+msgid "%1$d of %2$d seat used"
+msgid_plural "%1$d of %2$d seats used"
+msgstr[0] "%1$d de %2$d plaza usada"
+msgstr[1] "%1$d de %2$d plazas usadas"
+
+#: frontend/seats.php:181
+#, php-format, python-format
+msgid "%d over the limit"
+msgid_plural "%d over the limit"
+msgstr[0] "%d por encima del límite"
+msgstr[1] "%d por encima del límite"
+
+#: frontend/seats.php:182
+#, php-format, python-format
+msgid "%d seat left"
+msgid_plural "%d seats left"
+msgstr[0] "Queda %d plaza"
+msgstr[1] "Quedan %d plazas"
+
+#: frontend/seats.php:190 frontend/seats.php:198
+msgid "Group seats"
+msgstr "Plazas del grupo"
+
+#: frontend/seats.php:191 frontend/seats.php:199 frontend/seats.php:215
+#: frontend/seats.php:319
+msgid "Total seats"
+msgstr "Total de plazas"
+
+#: frontend/seats.php:191 frontend/seats.php:199 frontend/seats.php:216
+msgid "Seats used"
+msgstr "Plazas usadas"
+
+#: frontend/seats.php:191 frontend/seats.php:199 frontend/seats.php:217
+#: frontend/sections.php:128
+msgid "Seats left"
+msgstr "Plazas restantes"
+
+#: frontend/seats.php:192
+msgid "No seats recorded for this group yet."
+msgstr "Aún no hay plazas registradas para este grupo."
+
+#: frontend/seats.php:194
+msgid "Seat total set by the administrator."
+msgstr "Total de plazas fijado por el administrador."
+
+#: frontend/seats.php:195
+#, php-format, python-format
+msgid "Seats from Groups Plus, shared by all teams of %s."
+msgstr "Plazas de Groups Plus, compartidas por todos los equipos de %s."
+
+#: frontend/seats.php:195
+msgid "Seats from Groups Plus."
+msgstr "Plazas de Groups Plus."
+
+#: frontend/seats.php:196
+msgid "Seats bought through WooCommerce orders."
+msgstr "Plazas compradas mediante pedidos de WooCommerce."
+
+#: frontend/seats.php:201
+msgid "Group leaders do not use a seat."
+msgstr "Los líderes de grupo no ocupan plaza."
+
+#: frontend/seats.php:205
+msgid "Total seats (set by admin)"
+msgstr "Total de plazas (fijado por el administrador)"
+
+#: frontend/seats.php:206 frontend/seats.php:320
+msgid "Leave empty to count WooCommerce purchases automatically (products linked to this group)."
+msgstr "Déjalo vacío para contar automáticamente las compras de WooCommerce (productos vinculados a este grupo)."
+
+#: frontend/seats.php:207
+msgid "Save seats"
+msgstr "Guardar plazas"
+
+#: frontend/seats.php:229
+msgid "Yes"
+msgstr "Sí"
+
+#: frontend/seats.php:229
+msgid "No"
+msgstr "No"
+
+#: frontend/seats.php:260
+msgid "parent"
+msgstr "superior"
+
+#: frontend/seats.php:270
+msgid "Seat check (admin only)"
+msgstr "Comprobación de plazas (solo administrador)"
+
+#: frontend/seats.php:271
+#, php-format, python-format
+msgid "Group leaders: %s. Seats are counted from paid orders (completed / processing) of these leaders for products ticked \"Sells LearnDash group seats\"."
+msgstr "Líderes de grupo: %s. Las plazas se cuentan a partir de los pedidos pagados (completados / en proceso) de estos líderes para productos marcados con «Vende plazas de grupo de LearnDash»."
+
+#: frontend/seats.php:272 frontend/woocommerce.php:37
+#: frontend/woocommerce.php:151
+msgid "Order"
+msgstr "Pedido"
+
+#: frontend/seats.php:272
+msgid "Product"
+msgstr "Producto"
+
+#: frontend/seats.php:272 frontend/woocommerce.php:103
+msgid "Qty"
+msgstr "Cant."
+
+#: frontend/seats.php:272
+msgid "Sells seats"
+msgstr "Vende plazas"
+
+#: frontend/seats.php:272
+msgid "Related groups"
+msgstr "Grupos relacionados"
+
+#: frontend/seats.php:272
+msgid "Counted for"
+msgstr "Contado para"
+
+#: frontend/seats.php:273
+msgid "No WooCommerce orders found for this group's leaders (by account or billing email)."
+msgstr "No se encontraron pedidos de WooCommerce de los líderes de este grupo (por cuenta o correo de facturación)."
+
+#: frontend/seats.php:273 frontend/woocommerce.php:125
+msgid "WooCommerce is not active."
+msgstr "WooCommerce no está activo."
+
+#: frontend/seats.php:274
+msgid "Seat, team and organization values stored by other plugins (for example Groups Plus):"
+msgstr "Valores de plazas, equipos y organización guardados por otros plugins (por ejemplo Groups Plus):"
+
+#: frontend/seats.php:290
+msgid "Seats saved"
+msgstr "Plazas guardadas"
+
+#: frontend/seats.php:307
+msgid "Sells LearnDash group seats"
+msgstr "Vende plazas de grupo de LearnDash"
+
+#: frontend/seats.php:307
+msgid "Organization product: the quantity bought is added to the buyer's group as seats (shown on the dashboard)."
+msgstr "Producto para organizaciones: la cantidad comprada se suma como plazas al grupo del comprador (se muestra en el panel)."
+
+#: frontend/seats.php:316
+msgid "Dashboard seats"
+msgstr "Plazas del panel"
+
+#: frontend/sections.php:19
+msgid "Course Report"
+msgstr "Informe de cursos"
+
+#: frontend/sections.php:19
+msgid "User Report"
+msgstr "Informe de usuarios"
+
+#: frontend/sections.php:19
+msgid "Group Report"
+msgstr "Informe de grupos"
+
+#: frontend/sections.php:19
+msgid "Progress Charts"
+msgstr "Gráficos de progreso"
+
+#: frontend/sections.php:20 frontend/sections.php:39 frontend/sections.php:163
+#: frontend/sections.php:248
+msgid "Quiz Results"
+msgstr "Resultados de cuestionarios"
+
+#: frontend/sections.php:22 frontend/sections.php:32 frontend/sections.php:39
+#: frontend/sections.php:96 frontend/sections.php:125 frontend/shortcode.php:66
+msgid "Dashboard"
+msgstr "Panel"
+
+#: frontend/sections.php:23 frontend/sections.php:33
+msgid "Learning content"
+msgstr "Contenido de aprendizaje"
+
+#: frontend/sections.php:24 frontend/sections.php:34
+msgid "People"
+msgstr "Personas"
+
+#: frontend/sections.php:24 frontend/sections.php:236
+msgid "Group Leaders"
+msgstr "Líderes de grupo"
+
+#: frontend/sections.php:26
+msgid "Memberships & sales"
+msgstr "Membresías y ventas"
+
+#: frontend/sections.php:27
+msgid "LearnDash Orders"
+msgstr "Pedidos de LearnDash"
+
+#: frontend/sections.php:28 frontend/sections.php:36 frontend/sections.php:41
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: frontend/sections.php:29
+msgid "Taxonomies"
+msgstr "Taxonomías"
+
+#: frontend/sections.php:30 frontend/sections.php:37
+msgid "My account"
+msgstr "Mi cuenta"
+
+#: frontend/sections.php:30 frontend/sections.php:37 frontend/sections.php:190
+msgid "My Learning"
+msgstr "Mi aprendizaje"
+
+#: frontend/sections.php:30 frontend/sections.php:37 frontend/sections.php:40
+#: frontend/sections.php:197
+msgid "My Profile"
+msgstr "Mi perfil"
+
+#: frontend/sections.php:34 frontend/sections.php:39 frontend/sections.php:184
+#: frontend/sections.php:215
+msgid "My Groups"
+msgstr "Mis grupos"
+
+#: frontend/sections.php:39 frontend/sections.php:157
+msgid "My Courses"
+msgstr "Mis cursos"
+
+#: frontend/sections.php:39 frontend/student.php:51
+msgid "My Progress"
+msgstr "Mi progreso"
+
+#: frontend/sections.php:73 frontend/woocommerce.php:127
+msgid "Not found."
+msgstr "No encontrado."
+
+#: frontend/sections.php:96
+msgid "An overview of your entire site at a glance."
+msgstr "Una vista general de todo tu sitio de un vistazo."
+
+#: frontend/sections.php:96 frontend/sections.php:125 frontend/sections.php:223
+msgid "New learner"
+msgstr "Nuevo estudiante"
+
+#: frontend/sections.php:98
+msgid "Total users"
+msgstr "Usuarios totales"
+
+#: frontend/sections.php:98
+msgid "Group leaders"
+msgstr "Líderes de grupo"
+
+#: frontend/sections.php:98
+msgid "New users (30d)"
+msgstr "Nuevos usuarios (30 d)"
+
+#: frontend/sections.php:99
+msgid "Course enrolments"
+msgstr "Matrículas en cursos"
+
+#: frontend/sections.php:99
+msgid "Quiz attempts"
+msgstr "Intentos de cuestionarios"
+
+#: frontend/sections.php:99
+msgid "Quiz pass rate"
+msgstr "Tasa de aprobados en cuestionarios"
+
+#: frontend/sections.php:103
+msgid "Top courses"
+msgstr "Cursos principales"
+
+#: frontend/sections.php:103
+msgid "enrolled vs completed"
+msgstr "matriculados frente a completados"
+
+#: frontend/sections.php:104
+msgid "Completion overview"
+msgstr "Resumen de finalización"
+
+#: frontend/sections.php:106 frontend/student.php:57
+msgid "Recent activity"
+msgstr "Actividad reciente"
+
+#: frontend/sections.php:106 frontend/student.php:57
+msgid "No activity yet."
+msgstr "Aún no hay actividad."
+
+#: frontend/sections.php:107
+msgid "Newest users"
+msgstr "Usuarios más recientes"
+
+#: frontend/sections.php:125
+msgid "An overview of your groups and learners."
+msgstr "Una vista general de tus grupos y estudiantes."
+
+#: frontend/sections.php:127 frontend/sections.php:133
+msgid "My groups"
+msgstr "Mis grupos"
+
+#: frontend/sections.php:127 frontend/sections.php:133
+msgid "Need attention"
+msgstr "Requieren atención"
+
+#: frontend/sections.php:128
+msgid "Seats bought"
+msgstr "Plazas compradas"
+
+#: frontend/sections.php:129
+#, php-format, python-format
+msgid "%d course"
+msgid_plural "%d courses"
+msgstr[0] "%d curso"
+msgstr[1] "%d cursos"
+
+#: frontend/sections.php:129 frontend/sections.php:212
+msgid "Manage"
+msgstr "Gestionar"
+
+#: frontend/sections.php:130
+#, php-format
+msgid "%1$s · last active %2$s"
+msgstr "%1$s · última actividad %2$s"
+
+#: frontend/sections.php:133
+msgid "No groups assigned yet."
+msgstr "Aún no tienes grupos asignados."
+
+#: frontend/sections.php:133
+msgid "low progress / inactive 14d+"
+msgstr "poco progreso / inactivos 14 d o más"
+
+#: frontend/sections.php:133
+msgid "All learners are on track 🎉"
+msgstr "Todos los estudiantes van bien 🎉"
+
+#: frontend/sections.php:133
+msgid "Top performers"
+msgstr "Mejores resultados"
+
+#: frontend/sections.php:142
+#, php-format, python-format
+msgid "Welcome back, %s!"
+msgstr "¡Te damos la bienvenida de nuevo, %s!"
+
+#: frontend/sections.php:146
+msgid "Continue learning"
+msgstr "Seguir aprendiendo"
+
+#: frontend/sections.php:146
+msgid "Resume"
+msgstr "Reanudar"
+
+#: frontend/sections.php:148
+msgid "My courses"
+msgstr "Mis cursos"
+
+#: frontend/sections.php:149
+msgid "Recent quiz results"
+msgstr "Resultados recientes de cuestionarios"
+
+#: frontend/sections.php:157
+msgid "All your enrolled courses."
+msgstr "Todos tus cursos matriculados."
+
+#: frontend/sections.php:163
+msgid "All your quiz attempts."
+msgstr "Todos tus intentos de cuestionarios."
+
+#: frontend/sections.php:169
+msgid "Course certificate"
+msgstr "Certificado del curso"
+
+#: frontend/sections.php:169 frontend/sections.php:170
+msgid "Download"
+msgstr "Descargar"
+
+#: frontend/sections.php:170
+msgid "Quiz certificate"
+msgstr "Certificado del cuestionario"
+
+#: frontend/sections.php:171
+msgid "Your earned certificates."
+msgstr "Tus certificados obtenidos."
+
+#: frontend/sections.php:171
+msgid "No certificates earned yet."
+msgstr "Aún no has obtenido certificados."
+
+#: frontend/sections.php:182
+msgid "No courses assigned."
+msgstr "No hay cursos asignados."
+
+#: frontend/sections.php:184
+msgid "Groups you are a part of."
+msgstr "Grupos de los que formas parte."
+
+#: frontend/sections.php:184
+msgid "You are not in any group."
+msgstr "No estás en ningún grupo."
+
+#: frontend/sections.php:190
+msgid "Your personal learner view."
+msgstr "Tu vista personal de estudiante."
+
+#: frontend/sections.php:197
+msgid "Update your account details."
+msgstr "Actualiza los datos de tu cuenta."
+
+#: frontend/sections.php:199
+msgid "New password (optional)"
+msgstr "Nueva contraseña (opcional)"
+
+#: frontend/sections.php:199
+msgid "Confirm new password"
+msgstr "Confirmar nueva contraseña"
+
+#: frontend/sections.php:200 frontend/shortcode.php:65
+msgid "Logout"
+msgstr "Cerrar sesión"
+
+#: frontend/sections.php:215
+msgid "Manage members, courses, and leaders all in one place."
+msgstr "Gestiona miembros, cursos y líderes en un solo lugar."
+
+#: frontend/sections.php:215
+msgid "Manage learners in your groups."
+msgstr "Gestiona a los estudiantes de tus grupos."
+
+#: frontend/sections.php:216
+msgid "Filter groups..."
+msgstr "Filtrar grupos..."
+
+#: frontend/sections.php:223
+msgid "All users — search, enroll, groups, progress reset."
+msgstr "Todos los usuarios: busca, matricula, gestiona grupos y reinicia el progreso."
+
+#: frontend/sections.php:223
+msgid "Learners in your groups."
+msgstr "Estudiantes de tus grupos."
+
+#: frontend/sections.php:224
+msgid "Search name / email / username..."
+msgstr "Buscar nombre / correo / usuario..."
+
+#: frontend/sections.php:234
+msgid "Assign groups"
+msgstr "Asignar grupos"
+
+#: frontend/sections.php:234
+msgid "Remove Leader role?"
+msgstr "¿Quitar el rol de líder?"
+
+#: frontend/sections.php:234
+msgid "Remove role"
+msgstr "Quitar rol"
+
+#: frontend/sections.php:236
+msgid "Create leaders and assign groups."
+msgstr "Crea líderes y asigna grupos."
+
+#: frontend/sections.php:236
+msgid "Add existing user"
+msgstr "Añadir usuario existente"
+
+#: frontend/sections.php:236
+msgid "New leader account"
+msgstr "Nueva cuenta de líder"
+
+#: frontend/sections.php:237
+msgid "Leader"
+msgstr "Líder"
+
+#: frontend/sections.php:237
+msgid "No group leaders yet."
+msgstr "Aún no hay líderes de grupo."
+
+#: frontend/sections.php:248
+msgid "Latest 100 attempts."
+msgstr "Últimos 100 intentos."
+
+#: frontend/shortcode.php:18
+msgid "Server error."
+msgstr "Error del servidor."
+
+#: frontend/shortcode.php:18
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: frontend/shortcode.php:18 frontend/shortcode.php:67
+msgid "Loading..."
+msgstr "Cargando..."
+
+#: frontend/shortcode.php:18
+msgid "Network Error"
+msgstr "Error de red"
+
+#: frontend/shortcode.php:18
+msgid "No tabs are available for your account."
+msgstr "No hay pestañas disponibles para tu cuenta."
+
+#: frontend/shortcode.php:28
+msgid "LearnDash plugin is not active."
+msgstr "El plugin LearnDash no está activo."
+
+#: frontend/shortcode.php:31
+msgid "Login"
+msgstr "Iniciar sesión"
+
+#: frontend/shortcode.php:65
+msgid "Back to site"
+msgstr "Volver al sitio"
+
+#: frontend/student.php:22
+msgid "Course status"
+msgstr "Estado del curso"
+
+#: frontend/student.php:22
+msgid "Your enrolled courses"
+msgstr "Tus cursos matriculados"
+
+#: frontend/student.php:48
+#, php-format, python-format
+msgid "%s spent"
+msgstr "%s dedicados"
+
+#: frontend/student.php:48
+#, php-format, python-format
+msgid "Quiz avg %s"
+msgstr "Media de cuestionarios %s"
+
+#: frontend/student.php:48
+msgid "No activity"
+msgstr "Sin actividad"
+
+#: frontend/student.php:51
+msgid "Your learning progress, activity and time spent."
+msgstr "Tu progreso de aprendizaje, actividad y tiempo dedicado."
+
+#: frontend/student.php:52
+msgid "Average progress"
+msgstr "Progreso medio"
+
+#: frontend/student.php:52
+msgid "Steps completed"
+msgstr "Pasos completados"
+
+#: frontend/student.php:54
+msgid "Course progress"
+msgstr "Progreso de los cursos"
+
+#: frontend/woocommerce.php:17 frontend/woocommerce.php:38
+msgid "WooCommerce Orders"
+msgstr "Pedidos de WooCommerce"
+
+#: frontend/woocommerce.php:17
+msgid "Your store orders."
+msgstr "Los pedidos de tu tienda."
+
+#: frontend/woocommerce.php:17
+msgid "WooCommerce is not active. Activate WooCommerce to use this tab."
+msgstr "WooCommerce no está activo. Actívalo para usar esta pestaña."
+
+#: frontend/woocommerce.php:37 frontend/woocommerce.php:76
+msgid "Customer"
+msgstr "Cliente"
+
+#: frontend/woocommerce.php:37 frontend/woocommerce.php:76
+#: frontend/woocommerce.php:103 frontend/woocommerce.php:141
+#: frontend/woocommerce.php:151
+msgid "Total"
+msgstr "Total"
+
+#: frontend/woocommerce.php:37 frontend/woocommerce.php:76
+#: frontend/woocommerce.php:103
+msgid "Items"
+msgstr "Artículos"
+
+#: frontend/woocommerce.php:38
+msgid "Recent store orders (up to 50)."
+msgstr "Pedidos recientes de la tienda (hasta 50)."
+
+#: frontend/woocommerce.php:38
+msgid "Your recent purchases and order status."
+msgstr "Tus compras recientes y el estado de tus pedidos."
+
+#: frontend/woocommerce.php:39
+msgid "No WooCommerce orders found."
+msgstr "No se encontraron pedidos de WooCommerce."
+
+#: frontend/woocommerce.php:45 frontend/woocommerce.php:77
+msgid "WooCommerce Subscriptions"
+msgstr "Suscripciones de WooCommerce"
+
+#: frontend/woocommerce.php:45
+msgid "Recurring purchases and subscription status."
+msgstr "Compras recurrentes y estado de las suscripciones."
+
+#: frontend/woocommerce.php:46
+msgid "WooCommerce Subscriptions is not active. Install and activate the official WooCommerce Subscriptions extension to display subscriptions."
+msgstr "WooCommerce Subscriptions no está activo. Instala y activa la extensión oficial WooCommerce Subscriptions para mostrar las suscripciones."
+
+#: frontend/woocommerce.php:76
+msgid "Subscription"
+msgstr "Suscripción"
+
+#: frontend/woocommerce.php:76 frontend/woocommerce.php:138
+msgid "Next payment"
+msgstr "Próximo pago"
+
+#: frontend/woocommerce.php:76 frontend/woocommerce.php:139
+msgid "End date"
+msgstr "Fecha de fin"
+
+#: frontend/woocommerce.php:77
+msgid "Recent customer subscriptions (up to 50)."
+msgstr "Suscripciones recientes de clientes (hasta 50)."
+
+#: frontend/woocommerce.php:77
+msgid "Your recurring purchases, renewal dates and subscription management."
+msgstr "Tus compras recurrentes, fechas de renovación y gestión de suscripciones."
+
+#: frontend/woocommerce.php:78
+msgid "No WooCommerce subscriptions found for this account."
+msgstr "No se encontraron suscripciones de WooCommerce para esta cuenta."
+
+#: frontend/woocommerce.php:103
+msgid "No items."
+msgstr "Sin artículos."
+
+#: frontend/woocommerce.php:115
+msgid "Shipping"
+msgstr "Envío"
+
+#: frontend/woocommerce.php:123
+msgid "Unknown item."
+msgstr "Elemento desconocido."
+
+#: frontend/woocommerce.php:125
+msgid "WooCommerce Subscriptions is not active."
+msgstr "WooCommerce Subscriptions no está activo."
+
+#: frontend/woocommerce.php:130
+msgid "Subscription #"
+msgstr "Suscripción #"
+
+#: frontend/woocommerce.php:130
+msgid "Order #"
+msgstr "Pedido #"
+
+#: frontend/woocommerce.php:132
+msgid "Customer:"
+msgstr "Cliente:"
+
+#: frontend/woocommerce.php:133
+msgid "Payment:"
+msgstr "Pago:"
+
+#: frontend/woocommerce.php:134
+msgid "Billing:"
+msgstr "Facturación:"
+
+#: frontend/woocommerce.php:134
+#, php-format, python-format
+msgid "every %s"
+msgstr "cada %s"
+
+#: frontend/woocommerce.php:138
+msgid "Recurring total"
+msgstr "Total recurrente"
+
+#: frontend/woocommerce.php:139
+msgid "Last payment"
+msgstr "Último pago"
+
+#: frontend/woocommerce.php:144
+msgid "Customer note"
+msgstr "Nota del cliente"
+
+#: frontend/woocommerce.php:151
+msgid "Related orders"
+msgstr "Pedidos relacionados"
+
+#: frontend/woocommerce.php:154
+msgid "Manage in WooCommerce"
+msgstr "Gestionar en WooCommerce"
+
+#: frontend/woocommerce.php:155
+msgid "Manage subscription"
+msgstr "Gestionar suscripción"
+
+#: frontend/woocommerce.php:156
+msgid "Open full order page"
+msgstr "Abrir la página completa del pedido"
+
