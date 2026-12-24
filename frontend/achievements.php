@@ -20,7 +20,13 @@ function lddash_sec_achievements() {
         $points = learndash_get_user_course_points( $uid );
     }
 
-    $o = lddash_phead( __('Achievements', 'ld-pro-dashboard'), __('Your earned badges, achievement points and learner leaderboard.', 'ld-pro-dashboard') );
+    // The leaderboard lists other learners' names, badges and points, so it is
+    // only shown to non-admins when the site owner switches it on in settings.
+    $show_board = lddash_is_admin() || ! empty( lddash_cfg()['leaderboard'] );
+
+    $o = lddash_phead( __('Achievements', 'ld-pro-dashboard'), $show_board
+        ? __('Your earned badges, achievement points and learner leaderboard.', 'ld-pro-dashboard')
+        : __('Your earned badges and achievement points.', 'ld-pro-dashboard') );
 
     $o .= '<div class="ld-stats">';
     if ( null !== $points ) {
@@ -47,7 +53,7 @@ function lddash_sec_achievements() {
             esc_html( number_format_i18n( (int) $points ) ) . '</strong> ' . esc_html__('points earned', 'ld-pro-dashboard') . '</p></div>';
     }
 
-    if ( shortcode_exists( 'ld_achievements_leaderboard' ) ) {
+    if ( $show_board && shortcode_exists( 'ld_achievements_leaderboard' ) ) {
         $o .= '<div class="ld-card"><h3>' . esc_html__('Achievement Leaderboard', 'ld-pro-dashboard') . '</h3>' .
             do_shortcode( '[ld_achievements_leaderboard number="10" show_points="1"]' ) . '</div>';
     }

@@ -111,6 +111,7 @@
         function done(r, inM) {
             if (!r.success) { toast(r.data || T('error', 'Error'), 1); return; }
             var d = r.data || {};
+            if (d.keep && d.note) { if (inM) { showNote(d.note); } else { toast(d.note.text, d.note.type === 'bad'); } return; }   // e.g. no seats left: keep the form as typed
             if (d.msg) toast(d.msg);
             if (d.note) { if (inM) { S.note = d.note; } else { toast(d.note.text, d.note.type === 'bad'); } }   // result box shown inside the popup
             if (d.csv) {

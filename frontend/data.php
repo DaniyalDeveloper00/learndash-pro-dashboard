@@ -120,6 +120,20 @@ function lddash_user_courses($uid){
 }
 
 /**
+ * IDs of every course a user has completed, enrolled or not (LearnDash keeps progress when access ends).
+ * Read from the "course_completed_{id}" user meta and the "_sfwd-course_progress" record.
+ */
+function lddash_user_completed_course_ids($uid){
+    $uid=(int)$uid; $ids=[]; if($uid<1) return $ids;
+    foreach((array)get_user_meta($uid) as $k=>$v){
+        if(preg_match('/^course_completed_(\d+)$/',(string)$k,$m) && (int)(is_array($v)?reset($v):$v)>0) $ids[]=(int)$m[1];
+    }
+    $prog=get_user_meta($uid,'_sfwd-course_progress',true);
+    if(is_array($prog)){ foreach($prog as $cid=>$p){ if(is_array($p)&&(int)($p['total']??0)>0&&(int)($p['completed']??0)>=(int)$p['total']) $ids[]=(int)$cid; } }
+    return array_values(array_unique(array_filter($ids)));
+}
+
+/**
  * Returns a user's quiz attempts (newest first) from user meta.
  */
 function lddash_user_quizzes($uid){

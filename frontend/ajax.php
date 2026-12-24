@@ -122,7 +122,9 @@ add_action('wp_ajax_lddash',function(){
             if($already) $lines[]=esc_html(sprintf(_n('%d was already in the group.','%d were already in the group.',$already, 'ld-pro-dashboard'),$already));
             if($miss) $lines[]='<b>'.esc_html__('No account found for:', 'ld-pro-dashboard').'</b> '.esc_html(implode(', ',$miss)).'<br><small>'.esc_html__('Create their accounts first with "Create new learner", then add them.', 'ld-pro-dashboard').'</small> <button type="button" class="ld-btn sm" data-do="modal" data-m="newuser" data-group="'.(int)$gid.'">'.esc_html__('Create new learner', 'ld-pro-dashboard').'</button>';
             if($bad) $lines[]='<b>'.esc_html__('Not a valid email:', 'ld-pro-dashboard').'</b> '.esc_html(implode(', ',$bad));
-            if($full) $lines[]='<b>'.esc_html(sprintf(_n('%d skipped: no seats left.','%d skipped: no seats left.',$full, 'ld-pro-dashboard'),$full)).'</b> '.esc_html__('Request more seats in Membership.', 'ld-pro-dashboard');
+            if($full){ $fh=function_exists('lddash_seat_full_html')?lddash_seat_full_html($gid):'';
+                $lines[]=$fh!==''?'<b>'.esc_html(sprintf(_n('%d skipped: no seats left.','%d skipped: no seats left.',$full, 'ld-pro-dashboard'),$full)).'</b><br>'.preg_replace('#^<div class="ld-note bad" role="status"><div>|</div></div>$#','',$fh)
+                    :'<b>'.esc_html(sprintf(_n('%d skipped: no seats left.','%d skipped: no seats left.',$full, 'ld-pro-dashboard'),$full)).'</b> '.esc_html__('Request more seats in Membership.', 'ld-pro-dashboard'); }
             $type=$n&&!$miss&&!$bad&&!$full?'ok':($n?'warn':'bad');
             $ok(['note'=>['type'=>$type,'html'=>implode('<br>',$lines),'text'=>wp_strip_all_tags(implode(' ',$lines))]]);
         // Add / remove a group leader of one group (admin only).
@@ -153,7 +155,9 @@ add_action('wp_ajax_lddash',function(){
             $role=($admin&&($_POST['role']??'')==='group_leader')?'group_leader':get_option('default_role','subscriber');
             if($gid&&!$own($gid)) $no();
             if(!$admin&&!$gid) $no(__('Please select a group.', 'ld-pro-dashboard'));
-            if($gid&&function_exists('lddash_seat_left')){ $left=lddash_seat_left($gid); if($left!==null&&$left<1) $no(__('Seat limit reached for this company. Request more seats in the Membership page.', 'ld-pro-dashboard')); }
+            if($gid&&function_exists('lddash_seat_left')){ $left=lddash_seat_left($gid); if($left!==null&&$left<1){   // no seats left: refuse, show the "buy more seats" box in the popup
+                $fh=function_exists('lddash_seat_full_html')?lddash_seat_full_html($gid):''; if($fh==='') $no(__('Seat limit reached for this company. Request more seats in the Membership page.', 'ld-pro-dashboard'));
+                $ok(['keep'=>1,'note'=>['type'=>'bad','html'=>preg_replace('#^<div class="ld-note bad" role="status"><div>|</div></div>$#','',$fh),'text'=>trim(wp_strip_all_tags($fh))]]); } }
             $verr=apply_filters('lddash_user_create_errors','',$_POST); if($verr) $no($verr);   // registration fields (ACF) + data consent
             $nid=wp_insert_user(['user_login'=>$login,'user_email'=>$email,'user_pass'=>$pass,'first_name'=>$first,'last_name'=>$last,'display_name'=>trim($first.' '.$last)?:$login,'role'=>$role]);
             if(is_wp_error($nid)) $no($nid->get_error_message());

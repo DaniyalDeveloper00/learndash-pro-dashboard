@@ -62,7 +62,8 @@ function lddash_cfg(){
         'colors'                => wp_parse_args($saved_colors, $default_colors),
         'texts'                 => wp_parse_args($saved_texts, $default_texts),
         'use_elementor_globals' => (bool) get_option('lddash_use_elementor_globals', false),
-        'leader_content'        => (bool) get_option('lddash_leader_content', false),   // Group Leaders may create / edit their own courses, lessons, topics
+        'leader_content'        => (bool) get_option('lddash_leader_content', false),
+        'leaderboard'           => (bool) get_option('lddash_leaderboard', false),   // Show other learners' ranking to non-admins   // Group Leaders may create / edit their own courses, lessons, topics
         'per_page'              => 20,
     ]);
 }

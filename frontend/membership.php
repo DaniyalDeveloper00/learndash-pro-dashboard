@@ -214,7 +214,10 @@ function lddash_seat_used($gid){ return count(array_diff(lddash_group_users($gid
 
 /** Seats still free in a company group. null = no limit (admin, normal group, or a plan with 0 seats). */
 function lddash_seat_left($gid){
-    if(lddash_is_admin()) return null; $r=lddash_mem_for_group($gid); if(!$r||(int)$r->seats<1) return null;
+    if(lddash_is_admin()) return null;
+    // Same seat total the seat boxes show: membership plan, admin total, Groups Plus or WooCommerce purchases.
+    if(function_exists('lddash_group_seats')){ $st=lddash_group_seats($gid); return $st?(int)$st['left']:null; }
+    $r=lddash_mem_for_group($gid); if(!$r||(int)$r->seats<1) return null;
     return max(0,(int)$r->seats-lddash_seat_used($gid));
 }
 

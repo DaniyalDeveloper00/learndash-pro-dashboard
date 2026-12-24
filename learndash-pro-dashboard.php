@@ -3,7 +3,7 @@
  * Plugin Name: LearnDash PRO Dashboard
  * Plugin URI:  https://freesolution.site
  * Description: AJAX-powered frontend dashboard for LearnDash (Admin, Group Leader, Student): ProPanel-style reports, content management, taxonomies, notifications and memberships. Built by Dany.
- * Version:     2.12.0
+ * Version:     2.16.0
  * Author:      Dany
  * Author URI:  https://freesolution.site
  * Text Domain: ld-pro-dashboard
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
 
-define( 'LDDASH_VER', '2.12.0' );
+define( 'LDDASH_VER', '2.16.0' );
 define( 'LDDASH_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LDDASH_URL', plugin_dir_url( __FILE__ ) );
 

@@ -209,6 +209,48 @@ function lddash_seat_box( $gid ) {
     return $o . ( $admin ? lddash_seat_check( $gid ) : '' ) . '</div>';
 }
 
+/**
+ * Product a group leader can buy to get more seats: the "Buy more seats link" setting, otherwise the product the company
+ * bought (Groups Plus organization / seats product, or a product linked to the group or ticked "Sells seats").
+ */
+function lddash_seat_buy_url( $gid ) {
+    $set = trim( (string) get_option( 'lddash_seat_buy_url', '' ) );
+    if ( $set !== '' ) { return $set; }
+    $gid = (int) $gid; if ( $gid < 1 || ! function_exists( 'wc_get_orders' ) ) { return ''; }
+    $key = 'lddash_seatbuy_' . $gid; $hit = get_transient( $key ); if ( $hit !== false ) { return (string) $hit; }
+    $url = ''; $org = (int) wp_get_post_parent_id( $gid ); $mine = array_filter( [ $gid, $org ] );
+    foreach ( lddash_group_leader_ids( $gid ) as $lid ) {
+        foreach ( (array) wc_get_orders( [ 'customer_id' => $lid, 'status' => [ 'completed', 'processing' ], 'limit' => 20, 'orderby' => 'date', 'order' => 'DESC', 'type' => 'shop_order' ] ) as $o ) {
+            if ( ! is_object( $o ) || ! method_exists( $o, 'get_items' ) ) { continue; }
+            foreach ( $o->get_items() as $item ) {
+                $pid = method_exists( $item, 'get_product_id' ) ? (int) $item->get_product_id() : 0; if ( ! $pid ) { continue; }
+                $prod = function_exists( 'wc_get_product' ) ? wc_get_product( $pid ) : null;
+                $type = $prod && method_exists( $prod, 'get_type' ) ? $prod->get_type() : '';
+                $hit_g = in_array( $type, [ 'groups_plus_organizations', 'groups_plus_organizations_groups', 'groups_plus_seats' ], true )
+                    || array_intersect( $mine, lddash_seat_product_groups( $pid ) ) || lddash_seat_product_sells( $pid );
+                if ( $hit_g && get_post_status( $pid ) === 'publish' ) { $url = (string) get_permalink( $pid ); break 3; }
+            }
+        }
+    }
+    set_transient( $key, $url, 6 * HOUR_IN_SECONDS );
+    return $url;
+}
+
+/** Red box shown to a group leader when the group has no seats left, with a "Buy more seats" button. '' when seats remain. */
+function lddash_seat_full_html( $gid ) {
+    if ( lddash_is_admin() || ! function_exists( 'lddash_seat_left' ) ) { return ''; }
+    $left = lddash_seat_left( $gid ); if ( $left === null || $left > 0 ) { return ''; }
+    $s = lddash_group_seats( $gid ); if ( ! $s ) { return ''; }
+    if ( $s['source'] === 'membership' ) {   // dashboard membership plans keep their own seat requests
+        return '<div class="ld-note bad" role="status"><div>' . esc_html__( 'Seat limit reached for this company. Request more seats in the Membership page.', 'ld-pro-dashboard' ) . '</div></div>';
+    }
+    $url = lddash_seat_buy_url( $gid );
+    return '<div class="ld-note bad" role="status"><div><b>' . esc_html( sprintf( __( 'No seats left in this group: %1$d of %2$d seats used.', 'ld-pro-dashboard' ), (int) $s['used'], (int) $s['total'] ) ) . '</b> '
+        . esc_html__( 'Buy more seats to add more learners.', 'ld-pro-dashboard' )
+        . ( $url ? '<div class="ld-row" style="margin-top:8px"><a class="ld-btn sm" href="' . esc_url( $url ) . '">' . esc_html__( 'Buy more seats', 'ld-pro-dashboard' ) . '</a></div>' : '' )
+        . '</div></div>';
+}
+
 /** Three small boxes for a group card: "Total seats", "Seats used" and "Seats left" (dash when no total is set yet). */
 function lddash_seat_mini( $gid ) {
     $s = lddash_group_seats( $gid ); $used = $s ? (int) $s['used'] : (int) lddash_seat_used( $gid );

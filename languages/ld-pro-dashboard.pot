@@ -3798,3 +3798,37 @@ msgstr ""
 #: frontend/woocommerce.php:156
 msgid "Open full order page"
 msgstr ""
+
+msgid "Your earned badges and achievement points."
+msgstr ""
+
+msgid "Achievements leaderboard"
+msgstr ""
+
+msgid "Show the achievements leaderboard (other learners' names, badges and points) to students and Group Leaders"
+msgstr ""
+
+msgid "Off: everyone sees only their own badges and points. Admins always see the leaderboard."
+msgstr ""
+
+#, php-format
+msgid "No seats left in this group: %1$d of %2$d seats used."
+msgstr ""
+
+msgid "Buy more seats to add more learners."
+msgstr ""
+
+msgid "Buy more seats"
+msgstr ""
+
+msgid "Buy more seats link"
+msgstr ""
+
+msgid "Where group leaders go to buy more seats when their group is full. Leave empty to use the product the company originally bought."
+msgstr ""
+
+msgid "Access ended"
+msgstr ""
+
+msgid "Groups I belong to"
+msgstr ""

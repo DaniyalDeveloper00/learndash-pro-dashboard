@@ -3725,3 +3725,36 @@ msgstr "Gestionar suscripción"
 msgid "Open full order page"
 msgstr "Abrir la página completa del pedido"
 
+msgid "Your earned badges and achievement points."
+msgstr "Tus insignias obtenidas y tus puntos de logros."
+
+msgid "Achievements leaderboard"
+msgstr "Clasificación de logros"
+
+msgid "Show the achievements leaderboard (other learners' names, badges and points) to students and Group Leaders"
+msgstr "Mostrar la clasificación de logros (nombres, insignias y puntos de otros estudiantes) a los estudiantes y líderes de grupo"
+
+msgid "Off: everyone sees only their own badges and points. Admins always see the leaderboard."
+msgstr "Desactivado: cada persona ve solo sus propias insignias y puntos. Los administradores siempre ven la clasificación."
+
+#, php-format
+msgid "No seats left in this group: %1$d of %2$d seats used."
+msgstr "No quedan plazas en este grupo: %1$d de %2$d plazas usadas."
+
+msgid "Buy more seats to add more learners."
+msgstr "Compra más plazas para añadir más estudiantes."
+
+msgid "Buy more seats"
+msgstr "Comprar más plazas"
+
+msgid "Buy more seats link"
+msgstr "Enlace para comprar más plazas"
+
+msgid "Where group leaders go to buy more seats when their group is full. Leave empty to use the product the company originally bought."
+msgstr "Adónde van los líderes de grupo para comprar más plazas cuando su grupo está lleno. Déjalo vacío para usar el producto que la empresa compró originalmente."
+
+msgid "Access ended"
+msgstr "Acceso finalizado"
+
+msgid "Groups I belong to"
+msgstr "Grupos a los que pertenezco"

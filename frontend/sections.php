@@ -34,7 +34,10 @@ function lddash_menu_full($role){
         $head('people',__('People', 'ld-pro-dashboard')); $add('groups',__('My Groups', 'ld-pro-dashboard'),'layers'); $add('students',__('Learners', 'ld-pro-dashboard'),'users');
         $review();
         if(class_exists('WooCommerce')) { $head('woo',__('WooCommerce', 'ld-pro-dashboard')); $add('woo_orders',__('Orders', 'ld-pro-dashboard'),'shopping-bag'); $add('woo_subscriptions',__('Subscriptions', 'ld-pro-dashboard'),'refresh-cw'); }
-        $head('me',__('My account', 'ld-pro-dashboard')); $add('achievements',__('Achievements', 'ld-pro-dashboard'),'award'); $add('mymembership',__('Membership', 'ld-pro-dashboard'),'card'); $add('notifications',__('Notifications', 'ld-pro-dashboard'),'bell'); $add('mylearning',__('My Learning', 'ld-pro-dashboard'),'play'); $add('profile',__('My Profile', 'ld-pro-dashboard'),'user');
+        $head('me',__('My account', 'ld-pro-dashboard')); $add('achievements',__('Achievements', 'ld-pro-dashboard'),'award'); $add('mymembership',__('Membership', 'ld-pro-dashboard'),'card'); $add('notifications',__('Notifications', 'ld-pro-dashboard'),'bell'); $add('mylearning',__('My Learning', 'ld-pro-dashboard'),'play');
+        // The leader's own learning, same pages as a student (each shows only the leader's own data).
+        $add('mycourses',__('My Courses', 'ld-pro-dashboard'),'book'); $add('myprogress',__('My Progress', 'ld-pro-dashboard'),'pie'); $add('myquizzes',__('Quiz Results', 'ld-pro-dashboard'),'file'); $add('certificates',__('Certificates', 'ld-pro-dashboard'),'award'); $add('mygroups',__('Groups I belong to', 'ld-pro-dashboard'),'layers');
+        $add('profile',__('My Profile', 'ld-pro-dashboard'),'user');
     } else {
         $add('dashboard',__('Dashboard', 'ld-pro-dashboard'),'home'); $add('achievements',__('Achievements', 'ld-pro-dashboard'),'award'); $add('mycourses',__('My Courses', 'ld-pro-dashboard'),'book'); $add('myprogress',__('My Progress', 'ld-pro-dashboard'),'pie'); $add('myquizzes',__('Quiz Results', 'ld-pro-dashboard'),'file'); $add('certificates',__('Certificates', 'ld-pro-dashboard'),'award'); $add('mygroups',__('My Groups', 'ld-pro-dashboard'),'layers');
         $add('mymembership',__('Membership', 'ld-pro-dashboard'),'card'); $add('notifications',__('Notifications', 'ld-pro-dashboard'),'bell'); $add('profile',__('My Profile', 'ld-pro-dashboard'),'user');
@@ -167,6 +170,13 @@ function lddash_sec_myquizzes(){ return lddash_phead(__('Quiz Results', 'ld-pro-
  */
 function lddash_sec_certificates(){
     $uid=get_current_user_id(); $o=''; foreach(lddash_user_courses($uid) as $c){ if($c['cert']) $o.='<div class="ld-li"><div class="ld-gi">'.lddash_icon('award',20).'</div><div style="flex:1"><strong>'.esc_html($c['title']).'</strong><small>' . esc_html__('Course certificate', 'ld-pro-dashboard') . '</small></div><a class="ld-btn sm" target="_blank" href="'.esc_url($c['cert']).'">' . esc_html__('Download', 'ld-pro-dashboard') . '</a></div>'; }
+    // Courses completed earlier whose access has ended (license expired, removed from the group): the certificate stays available.
+    $seen=array_map(function($c){ return (int)$c['id']; },lddash_user_courses($uid));
+    foreach(lddash_user_completed_course_ids($uid) as $cid){
+        if(in_array($cid,$seen,true)||get_post_status($cid)!=='publish'||!function_exists('learndash_get_course_certificate_link')) continue;
+        $cert=learndash_get_course_certificate_link($cid,$uid); if(!$cert) continue;
+        $o.='<div class="ld-li"><div class="ld-gi">'.lddash_icon('award',20).'</div><div style="flex:1"><strong>'.esc_html(get_the_title($cid)).'</strong> <span class="ld-chip">'.esc_html__('Access ended', 'ld-pro-dashboard').'</span><small>' . esc_html__('Course certificate', 'ld-pro-dashboard') . '</small></div><a class="ld-btn sm" target="_blank" href="'.esc_url($cert).'">' . esc_html__('Download', 'ld-pro-dashboard') . '</a></div>';
+    }
     foreach(lddash_user_quizzes($uid) as $a){ $l=$a['certificate']['certificateLink']??''; if($l) $o.='<div class="ld-li"><div class="ld-gi">'.lddash_icon('award',20).'</div><div style="flex:1"><strong>'.esc_html(get_the_title($a['quiz']??0)).'</strong><small>' . esc_html__('Quiz certificate', 'ld-pro-dashboard') . '</small></div><a class="ld-btn sm" target="_blank" href="'.esc_url($l).'">' . esc_html__('Download', 'ld-pro-dashboard') . '</a></div>'; }
     return lddash_phead(__('Certificates', 'ld-pro-dashboard'),__('Your earned certificates.', 'ld-pro-dashboard')).'<div class="ld-card">'.($o?:lddash_empty(__('No certificates earned yet.', 'ld-pro-dashboard'))).'</div>';
 }
@@ -181,7 +191,8 @@ function lddash_sec_mygroups(){
         $ld=array_map('lddash_uname',lddash_group_leader_ids($g));
         $o.='<div class="ld-card"><h3>'.esc_html(get_the_title($g)).'</h3><small>'.esc_html(sprintf(__('Leader: %s', 'ld-pro-dashboard'),$ld?implode(', ',$ld):'—')).'</small><div style="margin-top:8px">'.($ch?:('<small>' . esc_html__('No courses assigned.', 'ld-pro-dashboard') . '</small>')).'</div></div>';
     }
-    return lddash_phead(__('My Groups', 'ld-pro-dashboard'),__('Groups you are a part of.', 'ld-pro-dashboard')).($o?:lddash_empty(__('You are not in any group.', 'ld-pro-dashboard')));
+    $title=lddash_role()==='leader'?__('Groups I belong to', 'ld-pro-dashboard'):__('My Groups', 'ld-pro-dashboard');   // leaders: "My Groups" is the page for the groups they lead
+    return lddash_phead($title,__('Groups you are a part of.', 'ld-pro-dashboard')).($o?:lddash_empty(__('You are not in any group.', 'ld-pro-dashboard')));
 }
 
 /**

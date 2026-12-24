@@ -24,6 +24,8 @@ add_action('admin_init', function() {
     register_setting('lddash_settings_group', 'lddash_texts', ['sanitize_callback' => 'lddash_sanitize_texts']);
     register_setting('lddash_settings_group', 'lddash_use_elementor_globals', ['sanitize_callback' => 'absint']);
     register_setting('lddash_settings_group', 'lddash_leader_content', ['sanitize_callback' => 'absint']);
+    register_setting('lddash_settings_group', 'lddash_leaderboard', ['sanitize_callback' => 'absint']);
+    register_setting('lddash_settings_group', 'lddash_seat_buy_url', ['sanitize_callback' => 'esc_url_raw']);
     register_setting('lddash_settings_group', 'lddash_tabs_off', ['sanitize_callback' => 'lddash_sanitize_tabs']);
 });
 
@@ -190,6 +192,7 @@ function lddash_settings_page() {
     $logo   = $cfg['logo'];
     $el_on  = !empty($cfg['use_elementor_globals']);
     $lc_on  = !empty($cfg['leader_content']);
+    $lb_on  = !empty($cfg['leaderboard']);
     ?>
     <div class="wrap">
         <h1><?php echo esc_html__( 'LearnDash PRO Dashboard Settings', 'ld-pro-dashboard' ); ?></h1>
@@ -272,6 +275,23 @@ function lddash_settings_page() {
                             <?php echo wp_kses_post( sprintf( __( 'Allow Group Leaders to create and edit their %s courses, lessons, topics and quizzes from the dashboard', 'ld-pro-dashboard' ), '<strong>' . esc_html__( 'own', 'ld-pro-dashboard' ) . '</strong>' ) ); ?>
                         </label>
                         <p class="description"><?php echo esc_html__( 'Leaders can never see or change content created by other people. Admins always have full access.', 'ld-pro-dashboard' ); ?></p>
+                    </td>
+                </tr>
+                <tr>
+                    <th><label for="lddash_leaderboard"><?php echo esc_html__( 'Achievements leaderboard', 'ld-pro-dashboard' ); ?></label></th>
+                    <td>
+                        <label>
+                            <input type="checkbox" name="lddash_leaderboard" id="lddash_leaderboard" value="1" <?php checked($lb_on); ?>>
+                            <?php echo esc_html__( 'Show the achievements leaderboard (other learners\' names, badges and points) to students and Group Leaders', 'ld-pro-dashboard' ); ?>
+                        </label>
+                        <p class="description"><?php echo esc_html__( 'Off: everyone sees only their own badges and points. Admins always see the leaderboard.', 'ld-pro-dashboard' ); ?></p>
+                    </td>
+                </tr>
+                <tr>
+                    <th><label for="lddash_seat_buy_url"><?php echo esc_html__( 'Buy more seats link', 'ld-pro-dashboard' ); ?></label></th>
+                    <td>
+                        <input type="url" class="regular-text" name="lddash_seat_buy_url" id="lddash_seat_buy_url" value="<?php echo esc_attr( (string) get_option( 'lddash_seat_buy_url', '' ) ); ?>" placeholder="https://">
+                        <p class="description"><?php echo esc_html__( 'Where group leaders go to buy more seats when their group is full. Leave empty to use the product the company originally bought.', 'ld-pro-dashboard' ); ?></p>
                     </td>
                 </tr>
             </table>
